@@ -1,0 +1,36 @@
+{
+  "name": "vmart-cx-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "fetch:stores": "node scripts/1-fetch-stores.mjs",
+    "fetch:reviews": "node scripts/2-fetch-reviews.mjs",
+    "analyze:reviews": "node scripts/3-analyze-reviews.mjs",
+    "compute:metrics": "node scripts/4-compute-metrics.mjs",
+    "refresh-data": "npm run fetch:stores && npm run fetch:reviews && npm run analyze:reviews && npm run compute:metrics"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "dotenv": "^16.4.7",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.475.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "recharts": "^2.15.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/leaflet": "^1.9.16",
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}
