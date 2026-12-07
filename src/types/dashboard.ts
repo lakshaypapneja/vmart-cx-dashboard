@@ -141,11 +141,60 @@ export interface DashboardMeta {
   analysis_method: string;
 }
 
+export interface ThemeShiftMetric {
+  theme: string;
+  count_90d: number;
+  share_90d_pct: number;
+  share_prior_pct: number;
+  delta_pp: number;
+}
+
+export interface StateMomentumRow {
+  state: string;
+  stores: number;
+  reviews_90d: number;
+  avg_90d: number;
+  lifetime_avg: number;
+  delta: number;
+  neg_pct: number;
+}
+
+export interface WatchlistStore {
+  place_id: string;
+  name: string;
+  city: string;
+  state: string;
+  lifetime_rating: number;
+  total_reviews: number;
+  reviews_90d: number;
+  avg_90d: number;
+  delta: number;
+  neg_90d: number;
+  is_flagship: boolean;
+  top_complaint: string | null;
+  sample_quote: string | null;
+}
+
+export interface EarlyWarning90d {
+  window_start: string;
+  window_end: string;
+  reviews_90d: number;
+  five_star_avg_words: number;
+  neg_avg_words: number;
+  short_five_pct: number;
+  slipping_total: number;
+  slipping_flagships_count: number;
+  theme_shifts: ThemeShiftMetric[];
+  state_momentum: StateMomentumRow[];
+  watchlist: WatchlistStore[];
+}
+
 export interface DashboardData {
   meta: DashboardMeta;
   themes_list: string[];
   chain_themes: ChainThemeMetric[];
   top_3_fixable_problems: FixableProblem[];
+  early_warning_90d?: EarlyWarning90d;
   top10_stores: RankStoreRow[];
   bottom10_stores: RankStoreRow[];
   states: GeoSummary[];

@@ -3,6 +3,7 @@ import type { DashboardData, RatingFilter } from './types/dashboard';
 import { KpiHeader } from './components/KpiHeader';
 import { FilterBar } from './components/FilterBar';
 import { InsightPanel } from './components/InsightPanel';
+import { EarlyWarningPanel } from './components/EarlyWarningPanel';
 import { TopBottomStores } from './components/TopBottomStores';
 import { ThemeChart } from './components/ThemeChart';
 import { StoreMap } from './components/StoreMap';
@@ -151,6 +152,13 @@ export default function App() {
               problems={data.top_3_fixable_problems}
               onSelectStore={openStore}
             />
+
+            {data.early_warning_90d && (
+              <EarlyWarningPanel
+                data={data.early_warning_90d}
+                onSelectStore={openStore}
+              />
+            )}
 
             <TopBottomStores
               stores={filteredStores}

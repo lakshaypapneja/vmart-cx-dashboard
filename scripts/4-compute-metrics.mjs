@@ -431,6 +431,131 @@ function main() {
 
   const usedLlm = reviews.some((r) => r.analysis_model && !['keyword-rules', 'star-rating'].includes(r.analysis_model));
 
+  // 90-Day Early-Warning Intelligence (dynamically computed from live reviews)
+  const datedReviews = reviews.filter((r) => r.published_at && !Number.isNaN(Date.parse(r.published_at)));
+  const maxReviewTs = datedReviews.length
+    ? Math.max(...datedReviews.map((r) => Date.parse(r.published_at)))
+    : Date.now();
+  const cut90Ts = maxReviewTs - 90 * 24 * 60 * 60 * 1000;
+  const last90Reviews = datedReviews.filter((r) => Date.parse(r.published_at) >= cut90Ts);
+  const olderReviews = datedReviews.filter((r) => Date.parse(r.published_at) < cut90Ts);
+
+  const avgWordLen = (arr) => {
+    const wt = arr.filter((r) => r.text && r.text.trim().length > 0);
+    if (!wt.length) return 0;
+    return round(wt.reduce((sum, r) => sum + r.text.trim().split(/\s+/).length, 0) / wt.length, 1);
+  };
+  const l90Five = last90Reviews.filter((r) => r.stars === 5);
+  const l90Neg = last90Reviews.filter((r) => r.stars <= 2);
+  const l90Text = last90Reviews.filter((r) => r.text && r.text.trim().length >= 3);
+  const shortFiveCount = l90Five.filter((r) => r.text && r.text.trim().length >= 3 && r.text.trim().split(/\s+/).length <= 3).length;
+
+  const themeNegShare = (arr) => {
+    const counts = new Map();
+    let total = 0;
+    for (const r of arr) {
+      for (const ts of Array.isArray(r.theme_sentiments) ? r.theme_sentiments : []) {
+        if (ts.sentiment === 'negative') {
+          counts.set(ts.theme, (counts.get(ts.theme) || 0) + 1);
+          total++;
+        }
+      }
+    }
+    return { counts, total };
+  };
+  const sh90 = themeNegShare(last90Reviews);
+  const shOld = themeNegShare(olderReviews);
+  const theme_shifts = THEMES.map((theme) => {
+    const c90 = sh90.counts.get(theme) || 0;
+    const cOld = shOld.counts.get(theme) || 0;
+    const pct90 = sh90.total > 0 ? round((c90 / sh90.total) * 100, 1) : 0;
+    const pctOld = shOld.total > 0 ? round((cOld / shOld.total) * 100, 1) : 0;
+    return {
+      theme,
+      count_90d: c90,
+      share_90d_pct: pct90,
+      share_prior_pct: pctOld,
+      delta_pp: round(pct90 - pctOld, 1),
+    };
+  }).sort((a, b) => b.count_90d - a.count_90d);
+
+  // State 90-day momentum (min 30 reviews in last 90d)
+  const state90Acc = new Map();
+  for (const r of last90Reviews) {
+    const st = storeById.get(r.place_id);
+    if (!st || !st.state || st.state === 'Unknown' || typeof st.rating !== 'number') continue;
+    if (!state90Acc.has(st.state)) {
+      state90Acc.set(st.state, { state: st.state, sum90: 0, sumLife: 0, n: 0, neg: 0, stores: new Set() });
+    }
+    const e = state90Acc.get(st.state);
+    e.sum90 += r.stars;
+    e.sumLife += st.rating;
+    e.n++;
+    if (r.stars <= 2) e.neg++;
+    e.stores.add(st.place_id);
+  }
+  const state_momentum = Array.from(state90Acc.values())
+    .filter((e) => e.n >= 30)
+    .map((e) => ({
+      state: e.state,
+      stores: e.stores.size,
+      reviews_90d: e.n,
+      avg_90d: round(e.sum90 / e.n, 2),
+      lifetime_avg: round(e.sumLife / e.n, 2),
+      delta: round((e.sum90 - e.sumLife) / e.n, 2),
+      neg_pct: round((e.neg / e.n) * 100, 1),
+    }))
+    .sort((a, b) => a.delta - b.delta);
+
+  // Slipping stores in last 90d (min 5 reviews in last 90d, delta <= -0.25)
+  const revsByStore90 = new Map();
+  for (const r of last90Reviews) {
+    if (!revsByStore90.has(r.place_id)) revsByStore90.set(r.place_id, []);
+    revsByStore90.get(r.place_id).push(r);
+  }
+  const slipping_stores = [];
+  for (const [pid, sRevs] of revsByStore90.entries()) {
+    const st = storeById.get(pid);
+    if (!st || typeof st.rating !== 'number' || sRevs.length < 5) continue;
+    const avg90 = sRevs.reduce((a, b) => a + b.stars, 0) / sRevs.length;
+    const delta = avg90 - st.rating;
+    if (delta <= -0.25) {
+      const negQuoteRev = sRevs.find((r) => r.stars <= 2 && r.text && r.text.trim().length > 15);
+      slipping_stores.push({
+        place_id: pid,
+        name: st.name,
+        city: st.city,
+        state: st.state,
+        lifetime_rating: st.rating,
+        total_reviews: st.total_reviews,
+        reviews_90d: sRevs.length,
+        avg_90d: round(avg90, 2),
+        delta: round(delta, 2),
+        neg_90d: sRevs.filter((r) => r.stars <= 2).length,
+        is_flagship: st.total_reviews >= 4000,
+        top_complaint: st.top_complaints[0]?.theme || null,
+        sample_quote: negQuoteRev
+          ? negQuoteRev.text.replace(/<br\s*\/?>/gi, ' ').trim().slice(0, 150)
+          : null,
+      });
+    }
+  }
+  slipping_stores.sort((a, b) => a.delta - b.delta);
+
+  const early_warning_90d = {
+    window_start: new Date(cut90Ts).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }),
+    window_end: new Date(maxReviewTs).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }),
+    reviews_90d: last90Reviews.length,
+    five_star_avg_words: avgWordLen(l90Five),
+    neg_avg_words: avgWordLen(l90Neg),
+    short_five_pct: l90Text.length ? round((shortFiveCount / l90Text.length) * 100, 1) : 0,
+    slipping_total: slipping_stores.length,
+    slipping_flagships_count: slipping_stores.filter((s) => s.is_flagship).length,
+    theme_shifts,
+    state_momentum,
+    watchlist: slipping_stores.slice(0, 12),
+  };
+
   const dashboard = {
     meta: {
       brand: 'V-Mart Retail',
@@ -457,6 +582,7 @@ function main() {
     themes_list: THEMES,
     chain_themes,
     top_3_fixable_problems,
+    early_warning_90d,
     top10_stores,
     bottom10_stores,
     states,
