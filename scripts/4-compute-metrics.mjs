@@ -64,7 +64,9 @@ function main() {
     process.exit(1);
   }
 
-  const stores = JSON.parse(fs.readFileSync(storesPath, 'utf8'));
+  const stores = JSON.parse(fs.readFileSync(storesPath, 'utf8')).filter(
+    (s) => (s.total_reviews || 0) > 0
+  );
   const reviews = JSON.parse(fs.readFileSync(reviewsPath, 'utf8'));
   const storesLog = fs.existsSync(path.join(RAW_DIR, 'stores-log.json'))
     ? JSON.parse(fs.readFileSync(path.join(RAW_DIR, 'stores-log.json'), 'utf8'))

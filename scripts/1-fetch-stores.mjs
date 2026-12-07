@@ -458,7 +458,9 @@ async function main() {
     deduped.set(placeId, store);
   }
 
-  const stores = Array.from(deduped.values()).sort((a, b) => b.total_reviews - a.total_reviews);
+  const stores = Array.from(deduped.values())
+    .filter((s) => s.total_reviews > 0)
+    .sort((a, b) => b.total_reviews - a.total_reviews);
 
   const jsonPath = path.join(DATA_DIR, 'stores.json');
   fs.writeFileSync(jsonPath, JSON.stringify(stores, null, 2));
