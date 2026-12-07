@@ -64,8 +64,9 @@ function main() {
     process.exit(1);
   }
 
+  const MIN_STORE_REVIEWS = Number(process.env.MIN_STORE_REVIEWS || 10);
   const stores = JSON.parse(fs.readFileSync(storesPath, 'utf8')).filter(
-    (s) => (s.total_reviews || 0) > 0
+    (s) => (s.total_reviews || 0) >= MIN_STORE_REVIEWS
   );
   const reviews = JSON.parse(fs.readFileSync(reviewsPath, 'utf8'));
   const storesLog = fs.existsSync(path.join(RAW_DIR, 'stores-log.json'))

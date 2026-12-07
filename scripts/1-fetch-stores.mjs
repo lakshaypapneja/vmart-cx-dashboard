@@ -458,8 +458,9 @@ async function main() {
     deduped.set(placeId, store);
   }
 
+  const MIN_STORE_REVIEWS = Number(process.env.MIN_STORE_REVIEWS || 10);
   const stores = Array.from(deduped.values())
-    .filter((s) => s.total_reviews > 0)
+    .filter((s) => s.total_reviews >= MIN_STORE_REVIEWS)
     .sort((a, b) => b.total_reviews - a.total_reviews);
 
   const jsonPath = path.join(DATA_DIR, 'stores.json');

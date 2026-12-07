@@ -157214,26 +157214,6 @@
     "analysis_model": "gemini-3.5-flash-lite"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xjeU5UTXRWblV3TmpodmFqTmxaVTVWWjJ0M2NVRRAB",
-    "place_id": "ChIJk721UQAJGToROGtfudPFTmU",
-    "store_name": "Kiit square V MART",
-    "city": "Bhubaneswar",
-    "state": "Odisha",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-12-01T11:49:34.879Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twc2VqZHFlbG93Y0ZSQ2FETlpObmhFUTNobGNXYxAB",
     "place_id": "ChIJo5y2EHRVjTkRyWfyp5YUjog",
     "store_name": "V-Mart - Bihta",
@@ -162333,26 +162313,6 @@
     "reason": "Customer appreciated service provided by staff member Laxmi.",
     "quote": "Good survive miss laxmi",
     "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OaFVrMVRPRVY2U2tsSmFVa3dUMjlyWWxZMGNGRRAB",
-    "place_id": "ChIJMduHJAD9YjkR4eto2sWd5b8",
-    "store_name": "V- mart",
-    "city": "Indore",
-    "state": "Madhya Pradesh",
-    "stars": 4,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-11-30T12:12:13.912Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xZdGQxZEpabWxsZUROSlZWUnBXUzE1YzNKemNYYxAB",
@@ -179376,26 +179336,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205SWNVcE5hMnhLYTFWeWRHOTFjMWxRTjFWRWFsRRAB",
-    "place_id": "ChIJk721UQAJGToROGtfudPFTmU",
-    "store_name": "Kiit square V MART",
-    "city": "Bhubaneswar",
-    "state": "Odisha",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-11-25T15:27:54.723Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pSQldIWlVkRGRqVEhKUWFqUktZbk0xTjFsek4zYxAB",
     "place_id": "ChIJxTLi1nkpCTkR_ICD1LeW59I",
     "store_name": "V-Mart - Dehradun-Haridwar Road",
@@ -179799,26 +179739,6 @@
     "reason": "Very good v Mart",
     "quote": "Very good v Mart",
     "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taaVNtMDJURWhyTURSbU0weEtNbWQ0VlZKYWJIYxAB",
-    "place_id": "ChIJ9b3HNgBZWjcRqs52lFW_VJE",
-    "store_name": "V-Mart Thakurhat",
-    "city": "Guwahati",
-    "state": "Assam",
-    "stars": 1,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-11-25T13:24:15.406Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoa2NqQk9XbEpHTUZCVU5uSmFXVlJKTTJoSWFtYxAB",
@@ -182498,26 +182418,6 @@
     "negative_themes": [],
     "reason": "Nice staff Razia",
     "quote": "Nice staff Razia",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SSmJVaEVSWEJZU2tWZmNsTnJPVTFqU1hnelVtYxAB",
-    "place_id": "ChIJTTo9-MtBrjsRrOMtrbHQI4s",
-    "store_name": "VMart",
-    "city": "Mallasandra, Bengaluru",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "Good",
-    "original_text": "Good",
-    "published_at": "2026-11-23T10:17:19.054Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Good",
-    "quote": "Good",
     "analysis_model": "keyword-rules"
   },
   {
@@ -185897,26 +185797,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkdE5tTk9aVGgzTkVkMlFWRnlNa0U0ZDFaMGRVRRAB",
-    "place_id": "ChIJk721UQAJGToROGtfudPFTmU",
-    "store_name": "Kiit square V MART",
-    "city": "Bhubaneswar",
-    "state": "Odisha",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-11-21T05:17:15.384Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tNNWIyaEVXSFZWTUdOQlpXaENNR2xuTm5WMlMxRRAB",
     "place_id": "ChIJ1QhJkeDdDDkR_Nv1VVW0n3w",
     "store_name": "V-Mart - Faridabad, NIT 1",
@@ -187582,26 +187462,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tNeGRGOTJVMGR3YjFnNWJ6UXpUbXc0UVhsS1ZFRRAB",
-    "place_id": "ChIJlSHUNyg9rjsRRCiWVDIC92c",
-    "store_name": "V-Mart",
-    "city": "Bengaluru",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "Nice product nice people",
-    "original_text": "Nice product nice people",
-    "published_at": "2026-11-18T10:33:49.104Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Nice product nice people",
-    "quote": "Nice product nice people",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkRlVraFdkVGN0U25WUFoxWmthVlJ4YjFaU1dXYxAB",
     "place_id": "ChIJc0R0CQCPRjcRyWRJkVFTNH8",
     "store_name": "V Mart - Golaghat-Gf Road",
@@ -187999,46 +187859,6 @@
     "reason": "Good service by Vinita",
     "quote": "Good service by Vinita",
     "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KelV6VkNhVXRJUWxwM2JtWnZUbXBZT1d4ak1sRRAB",
-    "place_id": "ChIJk721UQAJGToROGtfudPFTmU",
-    "store_name": "Kiit square V MART",
-    "city": "Bhubaneswar",
-    "state": "Odisha",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-11-18T03:57:51.299Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pNeWNqQk1jR3h2TFV0eE5VUk5jVXhzYUZobk9XYxAB",
-    "place_id": "ChIJk721UQAJGToROGtfudPFTmU",
-    "store_name": "Kiit square V MART",
-    "city": "Bhubaneswar",
-    "state": "Odisha",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-11-17T18:54:03.980Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQxNmRQLVJnEAE",
@@ -189267,26 +189087,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSeVZrSnViMUpLTVRsMloxRkNXRUV3VFVaeFltYxAB",
-    "place_id": "ChIJWfOMirODXjkRDrtXipnrBrM",
-    "store_name": "Route India V Mart",
-    "city": "Ahmedabad",
-    "state": "Gujarat",
-    "stars": 4,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-11-15T16:11:53.125Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkMmNrMDBYM3B1VG5OSVRqRndSVUUzUVhKWlgzYxAB",
     "place_id": "ChIJaZasafdxdDkRXp5nMElmbOY",
     "store_name": "V-Mart - Rajpura-Agra",
@@ -189878,26 +189678,6 @@
     "negative_themes": [],
     "reason": "The quantity of fabric is very good and  the staff of the store is vry polite in his behav",
     "quote": "The quantity of fabric is very good and  the staff of the store is vry polite in his behaviour",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsQlpEWk1lRGxJWm5GWmNFSlRlSFJIU1ZGelEyYxAB",
-    "place_id": "ChIJhd76QuGPXjkRVCa8N4kTipc",
-    "store_name": "Vmart",
-    "city": "Ahmedabad",
-    "state": "Gujarat",
-    "stars": 5,
-    "text": "Nice store",
-    "original_text": "Nice store",
-    "published_at": "2026-11-14T12:46:10.316Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Nice store",
-    "quote": "Nice store",
     "analysis_model": "keyword-rules"
   },
   {
@@ -191640,26 +191420,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2026-11-09T18:06:29.345Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21wQlpGSjRiUzFDVDBKTWFGQXphM0J6ZWtGRFRrRRAB",
-    "place_id": "ChIJtQj_oI7hDDkRgFNuxgh1FKk",
-    "store_name": "V Mart",
-    "city": "New Delhi",
-    "state": "Delhi",
-    "stars": 4,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-11-09T17:22:21.210Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -195856,26 +195616,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaS1FYSlNWRWxZYjFKVloxSTRXSEV6V1VKclJYYxAB",
-    "place_id": "ChIJ9b3HNgBZWjcRqs52lFW_VJE",
-    "store_name": "V-Mart Thakurhat",
-    "city": "Guwahati",
-    "state": "Assam",
-    "stars": 5,
-    "text": "Good",
-    "original_text": "Good",
-    "published_at": "2026-10-27T11:46:22.493Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Good",
-    "quote": "Good",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxVVl6Z3dhRFkxU3pSc2FrTmZUVjlzU1hJMmJsRRAB",
     "place_id": "ChIJQWCnrgmP4TgRBEfhH60d9HM",
     "store_name": "V Mart",
@@ -196035,26 +195775,6 @@
     "reason": "Good",
     "quote": "Good",
     "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21zNGEycDBXVTQxZDNReGFWOXdOeko1Y1ZKRWNXYxAB",
-    "place_id": "ChIJ9b3HNgBZWjcRqs52lFW_VJE",
-    "store_name": "V-Mart Thakurhat",
-    "city": "Guwahati",
-    "state": "Assam",
-    "stars": 1,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-10-27T07:38:26.627Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOYU5YbzRZVlZxVVRWd1pteHlXVU5rVEdNeVNHYxAB",
@@ -197183,26 +196903,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WbE5IWnBhazVhWm1velRuZ3lZMlF5WVc5aVYxRRAB",
-    "place_id": "ChIJ878lfNs3xzsR97DEXMU3Beo",
-    "store_name": "V MART",
-    "city": "Mahalingpur",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-10-21T06:06:12.404Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkeVFWcGFkMVl3UzBVeVRXdzVRbkJVZFhWRGRtYxAB",
     "place_id": "ChIJKUWvmPuFHjkREOEJmfdjGrE",
     "store_name": "V-Mart - Jammu",
@@ -197316,26 +197016,6 @@
     "reason": "Worst management I have ever seen. They didn't allowed my expecting wife to use washroom. ",
     "quote": "Worst management I have ever seen. They didn't allowed my expecting wife to use washroom. Though we have items in our cart and we were shopp",
     "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKaFJYQTJabkJGVG1Gd1kwdFFaMmM1VkhKQ1UxRRAB",
-    "place_id": "ChIJTTo9-MtBrjsRrOMtrbHQI4s",
-    "store_name": "VMart",
-    "city": "Mallasandra, Bengaluru",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-10-20T05:40:47.328Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5elZrdzVjVkF6V21WVVdreFlSVWhTVldZd1RYYxAB",
@@ -198514,26 +198194,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2prd01rY3dUMDVZYlhaRlJGQk9Sa3BXWkRKbFlVRRAB",
-    "place_id": "ChIJp3mVaQAZDTkRMXwGtHjKrY0",
-    "store_name": "V mart Lucknow Hussain Ganj",
-    "city": "Gurugram",
-    "state": "Haryana",
-    "stars": 4,
-    "text": "Good",
-    "original_text": "Good",
-    "published_at": "2026-10-14T07:09:58.120Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Good",
-    "quote": "Good",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poeldXcDZkR2xxWkVObVZ6WnhVbkZ3U1RGa1owRRAB",
     "place_id": "ChIJHVfKNSEW8TkRQgxLjv1U4dY",
     "store_name": "V-Mart - Deoghar",
@@ -199693,26 +199353,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poMldFVlZSa3RpWkRrM2NGZHpXbUZXVkRGek5WRRAB",
-    "place_id": "ChIJp4laRwCttTsRP5y6RuYLJcM",
-    "store_name": "v mart",
-    "city": "Nandyala",
-    "state": "Andhra Pradesh",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-10-08T17:02:36.273Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kbE9WaFZaMEZpYmpsalltTjRTV290UldOSVZXYxAB",
     "place_id": "ChIJ78x5CRM5EzkRh7dXo7Ie3bw",
     "store_name": "V-Mart - Jhunjhunu",
@@ -199955,55 +199595,6 @@
     "negative_themes": [],
     "reason": "Shobha",
     "quote": "Shobha",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Zd1dXMVVhMVZGVVVWTmNHaG1ZbW8xU2tkVVUzYxAB",
-    "place_id": "ChIJD_Q6musFDTkRupf4gZdlmyg",
-    "store_name": "V Mart",
-    "city": "New Delhi, Delhi",
-    "state": "Delhi",
-    "stars": 1,
-    "text": "Job Nangio Delhi yes",
-    "original_text": "Job Nangio Delhi yes",
-    "published_at": "2026-10-08T00:23:58.288Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Job Nangio Delhi yes",
-    "quote": "Job Nangio Delhi yes",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WVVZsUnVRVTl4YkY5UlQzUnRSR3N4TnpVelpVRRAB",
-    "place_id": "ChIJMduHJAD9YjkR4eto2sWd5b8",
-    "store_name": "V- mart",
-    "city": "Indore",
-    "state": "Madhya Pradesh",
-    "stars": 2,
-    "text": "Collection was average",
-    "original_text": "Collection was average",
-    "published_at": "2026-10-07T18:34:58.325Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "negative",
-    "theme_sentiments": [
-      {
-        "theme": "Product Availability",
-        "sentiment": "negative"
-      }
-    ],
-    "themes": [
-      "Product Availability"
-    ],
-    "negative_themes": [
-      "Product Availability"
-    ],
-    "reason": "Collection was average",
-    "quote": "Collection was average",
     "analysis_model": "keyword-rules"
   },
   {
@@ -201168,26 +200759,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxcVdFMVZSVUUyU2xWdE1HZEJkelEwU1hWNVRIYxAB",
-    "place_id": "ChIJTTo9-MtBrjsRrOMtrbHQI4s",
-    "store_name": "VMart",
-    "city": "Mallasandra, Bengaluru",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-10-03T08:13:57.615Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OUllVVTRRa2hKZGs1QloyOVlXVGRUYm01bFVYYxAB",
     "place_id": "ChIJmf1aoowbDTkRzlW4_vq3J3A",
     "store_name": "V-Mart - Delhi-Dwarka",
@@ -201355,26 +200926,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWWVUzTmZWbTV3V1VWUFFsQjJVMnBzVFd0TlkzYxAB",
-    "place_id": "ChIJk721UQAJGToROGtfudPFTmU",
-    "store_name": "Kiit square V MART",
-    "city": "Bhubaneswar",
-    "state": "Odisha",
-    "stars": 3,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-09-30T14:46:55.420Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "neutral",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCUllsTklhVzVoUW10YVJsZEpUbkJLZGtsUFdHYxAB",
     "place_id": "ChIJiUc5YrS38DkRetKpKDGs2Xw",
     "store_name": "V-Mart - Dumka",
@@ -201387,26 +200938,6 @@
     "likes": 0,
     "has_text": false,
     "sentiment": "neutral",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OTFFWUmhZMjV1TkdOeFZYWXpkbnBPTFhCWFdVRRAB",
-    "place_id": "ChIJUQAuzbKN4jkR7J3z5vWRcO0",
-    "store_name": "V-Mart",
-    "city": "Chagolia Pt.II",
-    "state": "Assam",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-09-29T16:09:45.393Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
     "theme_sentiments": [],
     "themes": [],
     "negative_themes": [],
@@ -201764,26 +201295,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kQ1RtcDZaRWRyWjBONllWOWtPRUZRWm10TU0xRRAB",
-    "place_id": "ChIJHy_WIwBvYjkRNt-qd9hfwzs",
-    "store_name": "V Mart Super Market",
-    "city": "Dhamnod",
-    "state": "Madhya Pradesh",
-    "stars": 5,
-    "text": "Very good 👍",
-    "original_text": "Very good 👍",
-    "published_at": "2026-09-27T02:02:28.592Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Very good 👍",
-    "quote": "Very good 👍",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kS1F6ZFVhRmgyZDJKaFgzRmtha1ZTTVVaamJWRRAB",
     "place_id": "ChIJY5Ie0Ju5wjsRwa9JwtOAoww",
     "store_name": "V-Mart",
@@ -201926,26 +201437,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205U1pqVkVOM042TTAxSmEzSmlUbGxpYW1reVozYxAB",
-    "place_id": "ChIJYzbsx92vwDsR86MoMg1mvdc",
-    "store_name": "V mart",
-    "city": "Gokak",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-09-24T16:01:37.677Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKck4wUnhVREpOYlU0dGRqRk5MVkZyZGsxZmJGRRAB",
     "place_id": "ChIJEwCznB7h9DkRWQmM3rneNpU",
     "store_name": "V-Mart - Birsa Chowk-Ranchi",
@@ -202082,26 +201573,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tseU9HRndUR0UwZDFKMWQwVjNkR2g2Um5CNGFrRRAB",
-    "place_id": "ChIJ6ySDRQCPyzsRTpVJi5YsSus",
-    "store_name": "V-MART",
-    "city": "Hyderabad",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "Good",
-    "original_text": "Good",
-    "published_at": "2026-09-22T17:03:19.336Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Good",
-    "quote": "Good",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xvdGRtMXdNRGhOZGxCUFFUUkphVGMzUlY5UFEzYxAB",
     "place_id": "ChIJiUc5YrS38DkRetKpKDGs2Xw",
     "store_name": "V-Mart - Dumka",
@@ -202171,33 +201642,6 @@
     "negative_themes": [],
     "reason": "The store itself is good and has a decent variety of clothes and other products. However, ",
     "quote": "The store itself is good and has a decent variety of clothes and other products. However, I found the prices to be quite high compared to th",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoWE5HNXZZVlpFTkhCSldTMURSakpKY2tORVdHYxAB",
-    "place_id": "ChIJUQAuzbKN4jkR7J3z5vWRcO0",
-    "store_name": "V-Mart",
-    "city": "Chagolia Pt.II",
-    "state": "Assam",
-    "stars": 5,
-    "text": "Very customer friendly service and good products...☺️",
-    "original_text": "Very customer friendly service and good products...☺️",
-    "published_at": "2026-09-21T15:53:35.914Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour"
-    ],
-    "negative_themes": [],
-    "reason": "Very customer friendly service and good products...☺️",
-    "quote": "Very customer friendly service and good products...☺️",
     "analysis_model": "keyword-rules"
   },
   {
@@ -202477,26 +201921,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OeWVXNWFkMEpGWkdZemMwZEtjbEJRUkRSbE1XYxAB",
-    "place_id": "ChIJ9b3HNgBZWjcRqs52lFW_VJE",
-    "store_name": "V-Mart Thakurhat",
-    "city": "Guwahati",
-    "state": "Assam",
-    "stars": 5,
-    "text": "Good",
-    "original_text": "Good",
-    "published_at": "2026-09-19T04:48:14.128Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Good",
-    "quote": "Good",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOM1pGSkJWMmgxTmpkWU0xVXlWWEp0YVdRd1YzYxAB",
     "place_id": "ChIJ71fmteUpXDkR3ErEV-Avgpg",
     "store_name": "V mart",
@@ -202566,26 +201990,6 @@
     "text": "Good",
     "original_text": "Good",
     "published_at": "2026-09-17T10:03:15.223Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Good",
-    "quote": "Good",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tscE1VZzJhMlpzYUhSM1pHUlJRWGg2TVdWZlFYYxAB",
-    "place_id": "ChIJ9b3HNgBZWjcRqs52lFW_VJE",
-    "store_name": "V-Mart Thakurhat",
-    "city": "Guwahati",
-    "state": "Assam",
-    "stars": 5,
-    "text": "Good",
-    "original_text": "Good",
-    "published_at": "2026-09-17T08:04:19.630Z",
     "likes": 0,
     "has_text": true,
     "sentiment": "positive",
@@ -203429,33 +202833,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWMWRrZFdjelZPYkZkRGMzZGhYMmhYV0U5S05HYxAB",
-    "place_id": "ChIJTTo9-MtBrjsRrOMtrbHQI4s",
-    "store_name": "VMart",
-    "city": "Mallasandra, Bengaluru",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "Well-maintained store with good quality products and reasonable prices. Overall, a great place to shop for Shobas apartment! 👍",
-    "original_text": "Well-maintained store with good quality products and reasonable prices. Overall, a great place to shop for Shobas apartment! 👍",
-    "published_at": "2026-09-08T12:16:09.501Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Pricing & Value"
-    ],
-    "negative_themes": [],
-    "reason": "Well-maintained store with good quality products and reasonable prices. Overall, a great p",
-    "quote": "Well-maintained store with good quality products and reasonable prices. Overall, a great place to shop for Shobas apartment! 👍",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkVk4yMW1WVFJhTUVGTmMyRnBRMDFxYVZCdFVXYxAB",
     "place_id": "ChIJ2QNn86ivgTkRBqoGIozcWLg",
     "store_name": "V-Mart - Jabalpur-Ghamapur",
@@ -203570,26 +202947,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0ZmNqUjJNbWxpTkUxWVVrSmlkMnhUVkd0alpsRRAB",
-    "place_id": "ChIJY5dMLkzP5zsRS-bFKrCvkis",
-    "store_name": "V.Mart Shopping Centre",
-    "city": "Mumbai",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-09-07T09:12:50.953Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tacFoxVXRZbFJXY3pFNVFrdERabEpVWjJGU1FYYxAB",
     "place_id": "ChIJJc32q7sVIToR_EWV3X3D5Ec",
     "store_name": "V Mart - Sambalpur-Charbhati Chowk",
@@ -203657,26 +203014,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GeVRFZGtkelkzWm5ZNWNWcHdTVkZpVkRsSlUzYxAB",
-    "place_id": "ChIJ6ySDRQCPyzsRTpVJi5YsSus",
-    "store_name": "V-MART",
-    "city": "Hyderabad",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-09-06T11:49:14.635Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25adVNrcDRWRE5xY2xWRVNIYzFPVFptV1dOamEyYxAB",
     "place_id": "ChIJ71fmteUpXDkR3ErEV-Avgpg",
     "store_name": "V mart",
@@ -203722,26 +203059,6 @@
     "reason": "It is near to my house easy to available",
     "quote": "It is near to my house easy to available",
     "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2prMlNVaDRRVmxTYzNWM2FUTldVV0poWWt0bVRuYxAB",
-    "place_id": "ChIJX8nZZQAHDTkRAYTpuY0xfq0",
-    "store_name": "Vmart",
-    "city": "New Delhi, Delhi",
-    "state": "Delhi",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-09-06T06:18:27.549Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaQ2FVaG1iVUY2ZFRGdU5HZG9YMGd3VEZOclEwRRAB",
@@ -203871,26 +203188,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4RlZITlpjREpmYWxaUE5uSTNjelZWVkhsRWVYYxAB",
-    "place_id": "ChIJ6ySDRQCPyzsRTpVJi5YsSus",
-    "store_name": "V-MART",
-    "city": "Hyderabad",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-09-05T05:22:09.189Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aQ01qWlJTSEo0Y1hSVFRHcHNSMHRaZDFodmNIYxAB",
     "place_id": "ChIJV1ZbI_TjDDkRq5d3sxxSGtc",
     "store_name": "V Mart",
@@ -203915,26 +203212,6 @@
     "negative_themes": [],
     "reason": "v mart sarojani nagar and nice collection home mart",
     "quote": "v mart sarojani nagar and nice collection home mart",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toTVdqSlJWVWR0Yld0NmNURm1RWGM1V2s5NFgzYxAB",
-    "place_id": "ChIJY5dMLkzP5zsRS-bFKrCvkis",
-    "store_name": "V.Mart Shopping Centre",
-    "city": "Mumbai",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "Good",
-    "original_text": "Good",
-    "published_at": "2026-09-04T12:24:50.267Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Good",
-    "quote": "Good",
     "analysis_model": "keyword-rules"
   },
   {
@@ -204138,46 +203415,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSSmVscFhaV3R0UWs1clZ6aDBVSE55VkU5aFNrRRAB",
-    "place_id": "ChIJ6ySDRQCPyzsRTpVJi5YsSus",
-    "store_name": "V-MART",
-    "city": "Hyderabad",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-09-02T11:26:13.346Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xBNVYxOUxlSGhhT1d3eVgyWkRNMUJ0ZFRCdWMzYxAB",
-    "place_id": "ChIJWfOMirODXjkRDrtXipnrBrM",
-    "store_name": "Route India V Mart",
-    "city": "Ahmedabad",
-    "state": "Gujarat",
-    "stars": 5,
-    "text": "Excellent",
-    "original_text": "Excellent",
-    "published_at": "2026-09-02T10:58:48.341Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Excellent",
-    "quote": "Excellent",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WalVUaHZWMkoyYWxkcVZqTndhRmRMVTIxNk5tYxAB",
     "place_id": "ChIJFxN3K3YPsDsRKbcOiGolR7c",
     "store_name": "V-MART",
@@ -204298,26 +203535,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwWk9FVTBjM296U0hkdmREVkpXR2t5WTFkRE1HYxAB",
-    "place_id": "ChIJyzBXKQDh9DkRbNaBYP-whR0",
-    "store_name": "V mart",
-    "city": "Ranchi",
-    "state": "Jharkhand",
-    "stars": 4,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-08-30T15:26:13.757Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aMlVtcENSbVpOVVhkR1ZsSkZOemN5TkhKRVFrRRAB",
     "place_id": "ChIJ71fmteUpXDkR3ErEV-Avgpg",
     "store_name": "V mart",
@@ -204347,26 +203564,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2026-08-30T09:21:38.149Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xnemVHWXlWRGhTUnpkSVFVVlNhV0ZIWTA1aFNFRRAB",
-    "place_id": "ChIJY5dMLkzP5zsRS-bFKrCvkis",
-    "store_name": "V.Mart Shopping Centre",
-    "city": "Mumbai",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-08-30T00:17:49.262Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -204490,46 +203687,6 @@
     "reason": "Good",
     "quote": "Good",
     "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xR1JUQnplamc1YkhCcVJGcDZiVjloTW0xS1VtYxAB",
-    "place_id": "ChIJYzbsx92vwDsR86MoMg1mvdc",
-    "store_name": "V mart",
-    "city": "Gokak",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "Congratulations",
-    "original_text": "Congratulations",
-    "published_at": "2026-08-26T08:43:49.703Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Congratulations",
-    "quote": "Congratulations",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210alFWQkRkVFl6TTJrelRGSldVek13Y2kxamJWRRAB",
-    "place_id": "ChIJa-vaYgDB1DsRxpNGYkgcAUQ",
-    "store_name": "V mart",
-    "city": "Nagpur",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-08-26T06:38:27.215Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tNMk9XMWlaVlJQYzAwM1JIbExZVXQ2UkVkbFVIYxAB",
@@ -204659,26 +203816,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OaFNUTndYMjE2T1dKTE9ISjFkUzF4ZG5JNFpIYxAB",
-    "place_id": "ChIJYzbsx92vwDsR86MoMg1mvdc",
-    "store_name": "V mart",
-    "city": "Gokak",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "Super",
-    "original_text": "Super",
-    "published_at": "2026-08-22T14:04:03.516Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Super",
-    "quote": "Super",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w4d1EyUXlaRkE0ZFUxWVlWOUNkSEE1VTFKcVZVRRAB",
     "place_id": "ChIJY5Ie0Ju5wjsRwa9JwtOAoww",
     "store_name": "V-Mart",
@@ -204717,174 +203854,6 @@
     "reason": null,
     "quote": null,
     "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s0eVlqSlRVSGd0UVZaRGVYcDRjbDgwTVVRMGVtYxAB",
-    "place_id": "ChIJlSHUNyg9rjsRRCiWVDIC92c",
-    "store_name": "V-Mart",
-    "city": "Bengaluru",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "Had a wonderful shopping experience at  👕✨ The store has a great collection of clothes for everyone, with good quality and attractive prices. The offers currently going on are really worth checking out. 🛍️🔥<br>A special thanks to the store representatives for their friendly and helpful service. Highly recommended is definitely a great place to visit for clothes and amazing offers! ⭐⭐⭐⭐⭐",
-    "original_text": "Had a wonderful shopping experience at  👕✨ The store has a great collection of clothes for everyone, with good quality and attractive prices. The offers currently going on are really worth checking out. 🛍️🔥<br>A special thanks to the store representatives for their friendly and helpful service. Highly recommended is definitely a great place to visit for clothes and amazing offers! ⭐⭐⭐⭐⭐",
-    "published_at": "2026-08-22T10:49:50.965Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Product Availability",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour",
-      "Product Availability",
-      "Pricing & Value"
-    ],
-    "negative_themes": [],
-    "reason": "Had a wonderful shopping experience at  👕✨ The store has a great collection of clothes fo",
-    "quote": "Had a wonderful shopping experience at  👕✨ The store has a great collection of clothes for everyone, with good quality and attractive price",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KRlVtbDRZVUkxVms4Mk1UVk5iMTlKVTJad1NIYxAB",
-    "place_id": "ChIJlSHUNyg9rjsRRCiWVDIC92c",
-    "store_name": "V-Mart",
-    "city": "Bengaluru",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "Had a wonderful shopping experience at V-Mart Yeshwantpur. The store was well maintained, and I was especially impressed by the polite, helpful, and professional behaviour of the staff. They were attentive, patient, and genuinely made the shopping experience comfortable and pleasant.<br>It’s always refreshing to receive such a warm response from store staff who are willing to assist customers with a positive attitude. Their courteous service truly made a difference.<br>Excellent customer service, friendly staff, and a great overall shopping experience. Highly recommended! ✨",
-    "original_text": "Had a wonderful shopping experience at V-Mart Yeshwantpur. The store was well maintained, and I was especially impressed by the polite, helpful, and professional behaviour of the staff. They were attentive, patient, and genuinely made the shopping experience comfortable and pleasant.<br>It’s always refreshing to receive such a warm response from store staff who are willing to assist customers with a positive attitude. Their courteous service truly made a difference.<br>Excellent customer service, friendly staff, and a great overall shopping experience. Highly recommended! ✨",
-    "published_at": "2026-08-22T08:58:07.949Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour"
-    ],
-    "negative_themes": [],
-    "reason": "Had a wonderful shopping experience at V-Mart Yeshwantpur. The store was well maintained, ",
-    "quote": "Had a wonderful shopping experience at V-Mart Yeshwantpur. The store was well maintained, and I was especially impressed by the polite, help",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sNmVtdG5URmx1VTFweWRUTjNjMHQ1YTB0TU5GRRAB",
-    "place_id": "ChIJlSHUNyg9rjsRRCiWVDIC92c",
-    "store_name": "V-Mart",
-    "city": "Bengaluru",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "Had a wonderful shopping experience at  The store has a great collection, good quality products, reasonable prices, and a pleasant atmosphere. The staff are friendly, helpful, and very supportive. Overall, a great place for shopping with family. Truly grateful for the excellent service and experience. Highly recommended! 🙏😊",
-    "original_text": "Had a wonderful shopping experience at  The store has a great collection, good quality products, reasonable prices, and a pleasant atmosphere. The staff are friendly, helpful, and very supportive. Overall, a great place for shopping with family. Truly grateful for the excellent service and experience. Highly recommended! 🙏😊",
-    "published_at": "2026-08-22T08:37:57.894Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Product Availability",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour",
-      "Product Availability",
-      "Pricing & Value"
-    ],
-    "negative_themes": [],
-    "reason": "Had a wonderful shopping experience at  The store has a great collection, good quality pro",
-    "quote": "Had a wonderful shopping experience at  The store has a great collection, good quality products, reasonable prices, and a pleasant atmospher",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaSGFtTk5jMDgxZUdJM056QktlbEJ5YjIxNVYwRRAB",
-    "place_id": "ChIJN8BYRACXyzsRaScl-71x8uc",
-    "store_name": "V mart",
-    "city": "Bandlaguda Jagir",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-08-21T17:18:06.837Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGbmJsbFhSV1k0ZDFoaldUYzBMVVJhTkVJd2NXYxAB",
-    "place_id": "ChIJN8BYRACXyzsRaScl-71x8uc",
-    "store_name": "V mart",
-    "city": "Bandlaguda Jagir",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "Good quality",
-    "original_text": "Good quality",
-    "published_at": "2026-08-21T16:17:03.881Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Good quality",
-    "quote": "Good quality",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SaU9XVm9hVkZrY0VGb0xXWkJWVTVpU2pSRGVIYxAB",
-    "place_id": "ChIJv-pOAcTdPzkRtvUw0XJoA-o",
-    "store_name": "V Mart",
-    "city": "Bikaner, Bikaner City",
-    "state": "Rajasthan",
-    "stars": 5,
-    "text": "Good service manisha",
-    "original_text": "Good service manisha",
-    "published_at": "2026-08-21T11:49:47.396Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour"
-    ],
-    "negative_themes": [],
-    "reason": "Good service manisha",
-    "quote": "Good service manisha",
-    "analysis_model": "keyword-rules"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xCSU4wc3phVUp2TFY4eWNITlVkMmxHTldWUFNsRRAB",
@@ -205088,26 +204057,6 @@
     "reason": "Sale na name employees a fsayva and 10,000 ni shopping pachi kye che k sale ma paysa deva ",
     "quote": "Sale na name employees a fsayva and 10,000 ni shopping pachi kye che k sale ma paysa deva padse aama amaru bov vdhare nuksan thyu che",
     "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sYVFUSkpNM2c0YjNWRmFqTktTRTE0YTJGclFWRRAB",
-    "place_id": "ChIJGUvvI5RZqDsR75OlZU59U3k",
-    "store_name": "V-Mart",
-    "city": "Coimbatore",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-08-16T17:17:19.453Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNnMHRYNjF3RRAB",
@@ -205572,38 +204521,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOek4xVmZRakZ5V0ZwcFUxbHplbkp2VWxGVGJYYxAB",
-    "place_id": "ChIJGUvvI5RZqDsR75OlZU59U3k",
-    "store_name": "V-Mart",
-    "city": "Coimbatore",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "Good collection, reasonable price.. should definitely visit",
-    "original_text": "Good collection, reasonable price.. should definitely visit",
-    "published_at": "2026-08-08T11:32:26.761Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Product Availability",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Product Availability",
-      "Pricing & Value"
-    ],
-    "negative_themes": [],
-    "reason": "Good collection, reasonable price.. should definitely visit",
-    "quote": "Good collection, reasonable price.. should definitely visit",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kVVVXSnFPV2N6Y3pSV1JrTjBabGRZYzFwUWJFRRAB",
     "place_id": "ChIJATJAbwBpfDkRPKlYywdDM5I",
     "store_name": "V mart karond",
@@ -205845,46 +204762,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CYWFFSnROVkkzYVhCaFdHMVZYemhuYVUxeVNuYxAB",
-    "place_id": "ChIJ9_8sTgDTDDkRV19A4A_TLAg",
-    "store_name": "V MART",
-    "city": "Palwal",
-    "state": "Haryana",
-    "stars": 5,
-    "text": "best quality product",
-    "original_text": "best quality product",
-    "published_at": "2026-08-06T07:11:23.800Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "best quality product",
-    "quote": "best quality product",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2paNVVHVk1XVk5tUjJaeFMwTjBSRjlxUjJoUldIYxAB",
-    "place_id": "ChIJD_Q6musFDTkRupf4gZdlmyg",
-    "store_name": "V Mart",
-    "city": "New Delhi, Delhi",
-    "state": "Delhi",
-    "stars": 5,
-    "text": "it provide best quality clothes",
-    "original_text": "it provide best quality clothes",
-    "published_at": "2026-08-06T05:35:06.975Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "it provide best quality clothes",
-    "quote": "it provide best quality clothes",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxV1drUkxOMnhJWVc5RlNrNTBUR2g2YlZCeVpFRRAB",
     "place_id": "ChIJV1ZbI_TjDDkRq5d3sxxSGtc",
     "store_name": "V Mart",
@@ -205909,26 +204786,6 @@
     "negative_themes": [],
     "reason": "Krishna Shukla good service and good store",
     "quote": "Krishna Shukla good service and good store",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGbFNERkZRbGxLVkU5R1NFSjFZbkZXY2pGRlZuYxAB",
-    "place_id": "ChIJ9b3HNgBZWjcRqs52lFW_VJE",
-    "store_name": "V-Mart Thakurhat",
-    "city": "Guwahati",
-    "state": "Assam",
-    "stars": 5,
-    "text": "Good",
-    "original_text": "Good",
-    "published_at": "2026-08-05T09:03:51.277Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Good",
-    "quote": "Good",
     "analysis_model": "keyword-rules"
   },
   {
@@ -206032,26 +204889,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xNNFJXcDRTMmd6VW1aV1FXSmpOV05FTm1KNFFXYxAB",
-    "place_id": "ChIJ-cKog5L5yzsRtYqn9VZroDY",
-    "store_name": "V MART",
-    "city": "Sangareddy",
-    "state": "Telangana",
-    "stars": 4,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-08-03T13:34:48.490Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSTk4ybExNRXAwYkVOa1dXdEhRV3B6V2xsMU9XYxAB",
     "place_id": "ChIJQ5x-93oJrjsRtZL8BZrbICg",
     "store_name": "V MART wholesale",
@@ -206130,26 +204967,6 @@
     "reason": "Good approach<br>Excellent services",
     "quote": "Good approach<br>Excellent services",
     "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oMlp6aFlVemN0T1Mxb1pHeFJTM1JHYjFGNVpYYxAB",
-    "place_id": "ChIJy6Zk07b_wDsRmTxSUHsNdZw",
-    "store_name": "V mart",
-    "city": "Ujalaiwadi",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-08-02T06:30:54.506Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOQlltZzVUV1pKVERBeFJtdHZUSGx2VkZsWWJWRRAB",
@@ -206592,26 +205409,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxNWVYRTFVbVpaVTJWUkxVODJhamRzUmpWSFJHYxAB",
-    "place_id": "ChIJhX4cO9yrwTsRZ6ZQzcwn9go",
-    "store_name": "V MART AND PLASTIC HOUSE",
-    "city": "Vakare",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-07-23T16:08:51.830Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURkMG9QUGdRRRAB",
     "place_id": "ChIJVVVVJQnj9TkR6zJckEylw1k",
     "store_name": "V-Mart - Jamshedpur-Sakchi Ambagan",
@@ -206630,26 +205427,6 @@
     "reason": "Nice",
     "quote": "Nice",
     "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxV1UydHZPRmRMT1hCdlZtNTZVa0UxV1hGYVJsRRAB",
-    "place_id": "ChIJp3mVaQAZDTkRMXwGtHjKrY0",
-    "store_name": "V mart Lucknow Hussain Ganj",
-    "city": "Gurugram",
-    "state": "Haryana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-07-21T15:28:28.106Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WV2FXaEpWbk54TjJndE9XZFlia1JYVFVGRGRYYxAB",
@@ -207107,26 +205884,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkeGFVbFFiRVZDTUdvdE9VRkVUV2wyY3pScFduYxAB",
-    "place_id": "ChIJEyE1cwCZyzsRCghkP2UmJQE",
-    "store_name": "V MART wholesale K/G stores",
-    "city": "Hyderabad",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-07-11T16:14:59.131Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGTFpIRlllbWhFYjNwQk5IQm9ZVGN4Y0hZeFVYYxAB",
     "place_id": "ChIJuW1ogF9ofDkRb_f9QrrW5EQ",
     "store_name": "V-Mart - Berasia",
@@ -207136,26 +205893,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2026-07-11T09:49:48.507Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0SFNWaGFSSE56U21SVFZFSk9VVGRKZHpkRmIxRRAB",
-    "place_id": "ChIJX8nZZQAHDTkRAYTpuY0xfq0",
-    "store_name": "Vmart",
-    "city": "New Delhi, Delhi",
-    "state": "Delhi",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-07-10T18:22:34.865Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -207251,46 +205988,6 @@
     "negative_themes": [],
     "reason": "Bad",
     "quote": "Bad",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tZeFdtaGpObEUzT0daQ1RFVmlhRzlWYjJSWk1rRRAB",
-    "place_id": "ChIJt-n6gUCbQjkRTu6xgD_eKDk",
-    "store_name": "V-MART",
-    "city": "Bali",
-    "state": "Rajasthan",
-    "stars": 5,
-    "text": "Nice 👍",
-    "original_text": "Nice 👍",
-    "published_at": "2026-07-07T03:59:30.952Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Nice 👍",
-    "quote": "Nice 👍",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKTk5uQjFiVVJRYldSRlZERlJXV2wyYVZGUVNIYxAB",
-    "place_id": "ChIJGbnvOJ4brjsROSTHzgqsFV4",
-    "store_name": "V MART",
-    "city": "Bagaluru",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "I purchased so many items very frendly",
-    "original_text": "I purchased so many items very frendly",
-    "published_at": "2026-07-06T14:43:45.445Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "I purchased so many items very frendly",
-    "quote": "I purchased so many items very frendly",
     "analysis_model": "keyword-rules"
   },
   {
@@ -207441,33 +206138,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201NlRYWTRZMWMwTVRKSWJXbzNUMlZFVGxGcFMwRRAB",
-    "place_id": "ChIJp4laRwCttTsRP5y6RuYLJcM",
-    "store_name": "v mart",
-    "city": "Nandyala",
-    "state": "Andhra Pradesh",
-    "stars": 5,
-    "text": "Good service",
-    "original_text": "Good service",
-    "published_at": "2026-07-02T11:54:34.841Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour"
-    ],
-    "negative_themes": [],
-    "reason": "Good service",
-    "quote": "Good service",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201SWIzVlFjVVJQV1dJMFQzaDZZVzFIZUZCVFdrRRAB",
     "place_id": "ChIJA-MGkF4LzDsR4_nOpc7mLRs",
     "store_name": "V Mart Stores Narsapur",
@@ -207593,46 +206263,6 @@
     "reason": null,
     "quote": null,
     "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1aWFETTJiSGhMUm1oNldWRjFlRk01TjFWelgyYxAB",
-    "place_id": "ChIJEyE1cwCZyzsRCghkP2UmJQE",
-    "store_name": "V MART wholesale K/G stores",
-    "city": "Hyderabad",
-    "state": "Telangana",
-    "stars": 2,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-06-30T15:51:16.340Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsVlRtNVViM05yUzFjelVXRlVMVnBuV0ZkSE4zYxAB",
-    "place_id": "ChIJsWReagD_qzsRmWAr4IMGYbg",
-    "store_name": "V mart malligai",
-    "city": "Chinthamaniyur, Semmandapatti",
-    "state": "Tamil Nadu",
-    "stars": 3,
-    "text": "Small village grocery store",
-    "original_text": "Small village grocery store",
-    "published_at": "2026-06-30T04:48:34.918Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "neutral",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Small village grocery store",
-    "quote": "Small village grocery store",
-    "analysis_model": "keyword-rules"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT204MlJ5MUxNa0pRZFdOS2JsVlhlQzFOVEhaNGNWRRAB",
@@ -207877,26 +206507,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOSWFsSlBibDlKWm1kbWVUTkRWSGhpZGsxa1FuYxAB",
-    "place_id": "ChIJN8ZrLQq7eTkRvNocZ6H97ak",
-    "store_name": "V Mart",
-    "city": "Lalitpur",
-    "state": "Uttar Pradesh",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-06-21T03:38:29.124Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OME4wdGFWa2h0Vm01dVlsRlpaREJxTkZKaGFrRRAB",
     "place_id": "ChIJpUqOwavLMjoRvCihywji914",
     "store_name": "V MART",
@@ -208017,33 +206627,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21rMVJFbFJaM04zZEcxc01rRXlVME0xTmkxc2RWRRAB",
-    "place_id": "ChIJv-pOAcTdPzkRtvUw0XJoA-o",
-    "store_name": "V Mart",
-    "city": "Bikaner, Bikaner City",
-    "state": "Rajasthan",
-    "stars": 5,
-    "text": "Good staff, Muskan, we both enjoyed coming here, we both enjoyed shopping here.",
-    "original_text": "good staff muskan hme yaha aake Botha acha lga yaha shopping karke both acha laga",
-    "published_at": "2026-06-16T10:56:02.561Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour"
-    ],
-    "negative_themes": [],
-    "reason": "Good staff, Muskan, we both enjoyed coming here, we both enjoyed shopping here.",
-    "quote": "Good staff, Muskan, we both enjoyed coming here, we both enjoyed shopping here.",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xCbGRuTXhkemswWm1wUVJtaFVPRkZZVUZkNU5XYxAB",
     "place_id": "ChIJ0b3Yvit9NjoRGjA4_YuhbfE",
     "store_name": "V-Mart",
@@ -208062,26 +206645,6 @@
     "reason": null,
     "quote": null,
     "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSUVYzYzRjbFpIWW5wRWVVRnNlbEJWU0VSNmQzYxAB",
-    "place_id": "ChIJGbnvOJ4brjsROSTHzgqsFV4",
-    "store_name": "V MART",
-    "city": "Bagaluru",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "Mobile purchased",
-    "original_text": "Mobile purchased",
-    "published_at": "2026-06-14T14:32:07.813Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Mobile purchased",
-    "quote": "Mobile purchased",
-    "analysis_model": "keyword-rules"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21wUldXZENVV04xT1dWME0zTkdRa0pKZUhWRlMxRRAB",
@@ -208131,26 +206694,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oaWIyOVhRVVpDVkdwQk5IVkxWbGxHT1VrMWVHYxAB",
-    "place_id": "ChIJyzBXKQDh9DkRbNaBYP-whR0",
-    "store_name": "V mart",
-    "city": "Ranchi",
-    "state": "Jharkhand",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-06-13T15:55:34.542Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSa1RrOXNUMmx2U0VOaVRVOXhaV2R4YVd4amMyYxAB",
     "place_id": "ChIJZXz4b7w3tDsRoXI9eYFuC8s",
     "store_name": "Vande Mart ( V-Mart)",
@@ -208180,26 +206723,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2026-06-12T18:11:56.075Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOR1FVbHFaSGhTZW01VGFHbDJNMDVvTTJKRmFIYxAB",
-    "place_id": "ChIJczsKCOsdwTsRAAAAMHY3rng",
-    "store_name": "V Mart Footwear",
-    "city": "Yadrav",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-06-12T03:44:18.723Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -208258,26 +206781,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2trM2FHbHNiazFRWW1wUWRWSnBYM3BrZWtsTFVGRRAB",
-    "place_id": "ChIJGbnvOJ4brjsROSTHzgqsFV4",
-    "store_name": "V MART",
-    "city": "Bagaluru",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "Nice explain",
-    "original_text": "Nice explain",
-    "published_at": "2026-06-10T07:10:01.018Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Nice explain",
-    "quote": "Nice explain",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tZMFNYRlNiR3BmYzJoSE0yNVVlVGRmWTBVMVpVRRAB",
     "place_id": "ChIJ0b3Yvit9NjoRGjA4_YuhbfE",
     "store_name": "V-Mart",
@@ -208296,26 +206799,6 @@
     "reason": null,
     "quote": null,
     "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oNWMzWjFXRmsxYkRsd1dWRXhRVFpFVW5WZk9FRRAB",
-    "place_id": "ChIJGbnvOJ4brjsROSTHzgqsFV4",
-    "store_name": "V MART",
-    "city": "Bagaluru",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "Our home needs all item purchased<br>Good response",
-    "original_text": "Our home needs all item purchased<br>Good response",
-    "published_at": "2026-06-09T11:05:50.440Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Our home needs all item purchased<br>Good response",
-    "quote": "Our home needs all item purchased<br>Good response",
-    "analysis_model": "keyword-rules"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsMmNHRnhTa1JHTTJsVFVraHJNbk0zWmpRMlVVRRAB",
@@ -208370,26 +206853,6 @@
     "likes": 0,
     "has_text": false,
     "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SdFJ6ZHNWRE5HU2s1NFp6TTFTR05JWm5acmFFRRAB",
-    "place_id": "ChIJtQj_oI7hDDkRgFNuxgh1FKk",
-    "store_name": "V Mart",
-    "city": "New Delhi",
-    "state": "Delhi",
-    "stars": 3,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-06-06T17:26:21.963Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "neutral",
     "theme_sentiments": [],
     "themes": [],
     "negative_themes": [],
@@ -208601,73 +207064,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KdVl6ZGtUV05JVjB4UGVtbHNUVE5GYzFobFUzYxAB",
-    "place_id": "ChIJGbnvOJ4brjsROSTHzgqsFV4",
-    "store_name": "V MART",
-    "city": "Bagaluru",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "Very friendly environment mobile refrigerator purchase",
-    "original_text": "Very friendly environment mobile refrigerator purchase",
-    "published_at": "2026-06-01T15:54:58.027Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour"
-    ],
-    "negative_themes": [],
-    "reason": "Very friendly environment mobile refrigerator purchase",
-    "quote": "Very friendly environment mobile refrigerator purchase",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOMFVFVmlVVjlTUjNkRGRrbElaVzVUWldkU1pYYxAB",
-    "place_id": "ChIJGbnvOJ4brjsROSTHzgqsFV4",
-    "store_name": "V MART",
-    "city": "Bagaluru",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "I will bye everything items",
-    "original_text": "I will bye everything items",
-    "published_at": "2026-06-01T08:19:53.032Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "I will bye everything items",
-    "quote": "I will bye everything items",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tjMWVURkROVGROY2tsQ2NHSkZlV1ZFUkRKVFVrRRAB",
-    "place_id": "ChIJGbnvOJ4brjsROSTHzgqsFV4",
-    "store_name": "V MART",
-    "city": "Bagaluru",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "All home needs buying last 10 years",
-    "original_text": "All home needs buying last 10 years",
-    "published_at": "2026-06-01T08:12:20.752Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "All home needs buying last 10 years",
-    "quote": "All home needs buying last 10 years",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kUVlrNVRlSE42U21VeVlUTTBWbmRUVVZWaGMzYxAB",
     "place_id": "ChIJs8pK9MVzPDoRvjxajPcK1Ww",
     "store_name": "V mart",
@@ -208765,26 +207161,6 @@
     "reason": "V-Mart's customer service is very good.",
     "quote": "V-Mart's customer service is very good.",
     "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OcWQzRlVNVmxWUnpod1ZraEpaRXBZUzE5SFYyYxAB",
-    "place_id": "ChIJhUB-c8C_XTkRu04H3jHkZYc",
-    "store_name": "V Mart",
-    "city": "Himatnagar, Rampur (Ghorvada)",
-    "state": "Gujarat",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-05-30T13:57:45.240Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GVE1uaElTR3B3VXpGVlFqUjVZVmxIZGsxeVJXYxAB",
@@ -209014,46 +207390,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WS2VIUXdMWEpoZWxoUlJtUnBORlpNWmtOTlJsRRAB",
-    "place_id": "ChIJp3mVaQAZDTkRMXwGtHjKrY0",
-    "store_name": "V mart Lucknow Hussain Ganj",
-    "city": "Gurugram",
-    "state": "Haryana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-05-23T22:32:31.740Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOVFVDMVdZM05xT1dGWE1YaFJiVGRtTlZWdGRVRRAB",
-    "place_id": "ChIJ9b3HNgBZWjcRqs52lFW_VJE",
-    "store_name": "V-Mart Thakurhat",
-    "city": "Guwahati",
-    "state": "Assam",
-    "stars": 1,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-05-21T11:59:56.339Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sQ1ZrMTZXbEpMWWpWTFZUVndVRGsyZEZBeVNGRRAB",
     "place_id": "ChIJoQpu8IjD5zsRxMKoaC1ptnI",
     "store_name": "V Mart",
@@ -209161,26 +207497,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0cVRrOHdPRXRzUVVwd05ESjVUalJrY2psSVNsRRAB",
-    "place_id": "ChIJX8nZZQAHDTkRAYTpuY0xfq0",
-    "store_name": "Vmart",
-    "city": "New Delhi, Delhi",
-    "state": "Delhi",
-    "stars": 1,
-    "text": "Making C, there is no store there",
-    "original_text": "C bana rhe, koi store ni h waha",
-    "published_at": "2026-05-17T15:04:03.345Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Making C, there is no store there",
-    "quote": "Making C, there is no store there",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4clVHb3pSRmR6TkRjd1VtTjNOME5UUjNSSlduYxAB",
     "place_id": "ChIJA-MGkF4LzDsR4_nOpc7mLRs",
     "store_name": "V Mart Stores Narsapur",
@@ -209190,46 +207506,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2026-05-14T14:40:20.909Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWSWIzVlhOMjl1ZUdkV2FucHBha2RMUWpFdFpsRRAB",
-    "place_id": "ChIJhd76QuGPXjkRVCa8N4kTipc",
-    "store_name": "Vmart",
-    "city": "Ahmedabad",
-    "state": "Gujarat",
-    "stars": 1,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-05-14T05:51:18.950Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oMGRWcDZYMHRHZHpkMk5HRnZibU4zVlRkbFFtYxAB",
-    "place_id": "ChIJhX4cO9yrwTsRZ6ZQzcwn9go",
-    "store_name": "V MART AND PLASTIC HOUSE",
-    "city": "Vakare",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-05-11T13:23:39.232Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -209874,26 +208150,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ONk5tUnFNa05LVVVjMFREbDFSRVY0VDFGUFpWRRAB",
-    "place_id": "ChIJHy_WIwBvYjkRNt-qd9hfwzs",
-    "store_name": "V Mart Super Market",
-    "city": "Dhamnod",
-    "state": "Madhya Pradesh",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-04-13T15:33:59.540Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoa05tZHBhVVYyT0ZaUE4xcHhZMWRFYW0xa05FRRAB",
     "place_id": "ChIJZXz4b7w3tDsRoXI9eYFuC8s",
     "store_name": "Vande Mart ( V-Mart)",
@@ -209958,26 +208214,6 @@
     "negative_themes": [],
     "reason": "BEST V2 IN THE CITY I HAVE EVER SEEN",
     "quote": "BEST V2 IN THE CITY I HAVE EVER SEEN",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWV2NtSTNUR0pWUms1clJ5MTVkMUl3WkVod2FVRRAB",
-    "place_id": "ChIJcVnZSwDdDDkRz8AGmTwcIPA",
-    "store_name": "V mart retail",
-    "city": "Faridabad",
-    "state": "Haryana",
-    "stars": 5,
-    "text": "Good",
-    "original_text": "Good",
-    "published_at": "2026-04-09T12:55:56.929Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Good",
-    "quote": "Good",
     "analysis_model": "keyword-rules"
   },
   {
@@ -210228,26 +208464,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21vM0xXTlpkVVY1WW01SGN6TTNSMnRHTWxoQ1ZGRRAB",
-    "place_id": "ChIJTVyIfAAJrTsR-QBCdL8OQvE",
-    "store_name": "V MART - AMBUR",
-    "city": "Ambur",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "Good response",
-    "original_text": "Good response",
-    "published_at": "2026-03-31T13:01:39.201Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Good response",
-    "quote": "Good response",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21wVFQzcEZZazB6V1RKek5FUllVMloxWlU0emNIYxAB",
     "place_id": "ChIJ0b3Yvit9NjoRGjA4_YuhbfE",
     "store_name": "V-Mart",
@@ -210422,53 +208638,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poU1NtSTNibVZNUjFCT1N6Rm5aa0k0ZFRacFkzYxAB",
-    "place_id": "ChIJ878lfNs3xzsR97DEXMU3Beo",
-    "store_name": "V MART",
-    "city": "Mahalingpur",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "V Mart is a good budget shopping mall. It has a good selection of household items and kids items at low prices. Although the quality is average, it is a good value for the price 👍. A good place for family shopping",
-    "original_text": "V Mart ಒಂದು ಉತ್ತಮ ಬಜೆಟ್ ಶಾಪಿಂಗ್ ಮಳಿಗೆ. ಇಲ್ಲಿ ಕಡಿಮೆ ಬೆಲೆಯಲ್ಲಿ  ಮನೆ ಬಳಕೆ ವಸ್ತುಗಳು ಹಾಗೂ ಮಕ್ಕಳಿಗೆ ಉತ್ತಮ ಆಯ್ಕೆಗಳು ಸಿಗುತ್ತವೆ. ಕ್ವಾಲಿಟಿ ಸರಾಸರಿ ಇದ್ದರೂ, ಬೆಲೆಗೆ ತಕ್ಕ ಮೌಲ್ಯ ದೊರೆಯುತ್ತದೆ 👍. ಕುಟುಂಬ ಶಾಪಿಂಗ್‌ಗೆ ಸೂಕ್ತ ಸ್ಥಳ",
-    "published_at": "2026-03-23T15:29:46.576Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Pricing & Value"
-    ],
-    "negative_themes": [],
-    "reason": "V Mart is a good budget shopping mall. It has a good selection of household items and kids",
-    "quote": "V Mart is a good budget shopping mall. It has a good selection of household items and kids items at low prices. Although the quality is aver",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xCTU5VVlBlamRuYkVKYWJrZExkVkp4V1ZwWldIYxAB",
-    "place_id": "ChIJ878lfNs3xzsR97DEXMU3Beo",
-    "store_name": "V MART",
-    "city": "Mahalingpur",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-03-23T15:23:47.306Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSbWJYVnphbmMwVldsc2MxZGlPSG80TTNaaWFFRRAB",
     "place_id": "ChIJbQ3r-9JDqTsRL2gMsSg7nhc",
     "store_name": "Vmart-Vela Mobile Accessories",
@@ -210607,26 +208776,6 @@
     "reason": "Early morning opening nice",
     "quote": "Early morning opening nice",
     "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201bFYxcFZRVVpTUmxweFVXNVRRMmRUVkVaMkxXYxAB",
-    "place_id": "ChIJO0MB52wjDTkRtLk_tpVLg40",
-    "store_name": "V Mart Luggage Bags Counter",
-    "city": "Gurugram",
-    "state": "Haryana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-03-17T18:11:22.062Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oc2JGQmZlamhoWDNoSFdVUnNjMlZEU25Sek0xRRAB",
@@ -211408,26 +209557,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21JdFEwaHVSM2R1VTJoelFtVnNZV052U0RGeU9WRRAB",
-    "place_id": "ChIJHy_WIwBvYjkRNt-qd9hfwzs",
-    "store_name": "V Mart Super Market",
-    "city": "Dhamnod",
-    "state": "Madhya Pradesh",
-    "stars": 1,
-    "text": "This is so good",
-    "original_text": "This is so good",
-    "published_at": "2026-03-01T16:59:39.563Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Brief positive comment.",
-    "quote": "This is so good",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaaU5qZE9jMnRVU25FellrVTRRa2RCZFZKa1gzYxAB",
     "place_id": "ChIJN5u3wzuuuTsRf_BCnbAJrFw",
     "store_name": "V-Mart Super Market",
@@ -211535,40 +209664,6 @@
     "reason": null,
     "quote": null,
     "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0U1JXWnNaMlpuT0hRM1pqTmtZVlZOTXkxak1sRRAB",
-    "place_id": "ChIJP3smdgDB5zsRlZtC-vw8ibA",
-    "store_name": "V MART",
-    "city": "Kalyan",
-    "state": "Maharashtra",
-    "stars": 4,
-    "text": "Good variety of items and generally convenient to buy from, although, many have noticed that some items here are on the pricier side compared to other grocery stores (not talking about imported items). Kindly requesting the management to fix this.",
-    "original_text": "Good variety of items and generally convenient to buy from, although, many have noticed that some items here are on the pricier side compared to other grocery stores (not talking about imported items). Kindly requesting the management to fix this.",
-    "published_at": "2026-02-21T21:19:41.358Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "neutral",
-    "theme_sentiments": [
-      {
-        "theme": "Product Availability",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "negative"
-      }
-    ],
-    "themes": [
-      "Product Availability",
-      "Pricing & Value"
-    ],
-    "negative_themes": [
-      "Pricing & Value"
-    ],
-    "reason": "Liked the variety but found some items pricey.",
-    "quote": "Good variety... some items here are on the pricier side",
-    "analysis_model": "gemini-3.5-flash-lite"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkS1VHVmhZbmczVUhocE1uVnVSM0JxWkdJMWFXYxAB",
@@ -211820,26 +209915,6 @@
     "analysis_model": "gemini-3.5-flash-lite"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sVWNqWk1hMng0VmpkR2RHNVRjRE5wT0ZaMVpWRRAB",
-    "place_id": "ChIJTzj7dqONyzsR4WlyVXJMMLU",
-    "store_name": "V MART",
-    "city": "Kistareddypet, Hyderabad",
-    "state": "Telangana",
-    "stars": 1,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-02-09T17:34:43.445Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOWE1FdENXbkZ3ZVU1dlZrRTVhVVZsWWpGYWNIYxAB",
     "place_id": "ChIJMeT9DbnvNzoR1IssYc9Q9PE",
     "store_name": "V Mart",
@@ -212053,26 +210128,6 @@
     "analysis_model": "gemini-3.5-flash-lite"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5Q1RWaGtiVUpqZUVWcFVtNTBhbTVsVm5WT1dVRRAB",
-    "place_id": "ChIJp4laRwCttTsRP5y6RuYLJcM",
-    "store_name": "v mart",
-    "city": "Nandyala",
-    "state": "Andhra Pradesh",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-02-06T01:11:26.827Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsS2N6TjJaMWxwVUROa1JFRXdUWFo1VEhSMlVYYxAB",
     "place_id": "ChIJ0b3Yvit9NjoRGjA4_YuhbfE",
     "store_name": "V-Mart",
@@ -212199,26 +210254,6 @@
     "reason": "Satisfied with product collection.",
     "quote": "Good collection",
     "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205VGNEQm5jamRsYzE5TFZUaEpXbGhRU0hwNFYzYxAB",
-    "place_id": "ChIJ-cKog5L5yzsRtYqn9VZroDY",
-    "store_name": "V MART",
-    "city": "Sangareddy",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-02-02T13:03:35.043Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pNNVFVTXdUbDh0U3pSR2IzTkVaMlpmYTNSRFRYYxAB",
@@ -212434,26 +210469,6 @@
     "negative_themes": [],
     "reason": "Short positive comment.",
     "quote": "Good",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205Vk5HcEJkWEpJZGpab1VFVTJhVGRZYjBkdFYwRRAB",
-    "place_id": "ChIJX8nZZQAHDTkRAYTpuY0xfq0",
-    "store_name": "Vmart",
-    "city": "New Delhi, Delhi",
-    "state": "Delhi",
-    "stars": 1,
-    "text": "Here is no any v-mart",
-    "original_text": "Here is no any v-mart",
-    "published_at": "2026-01-20T13:39:01.468Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Claimed store location does not exist.",
-    "quote": "Here is no any v-mart",
     "analysis_model": "gemini-3.5-flash-lite"
   },
   {
@@ -212691,26 +210706,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OUFVHOUxhMFptT1VGSWEweG5PRGt6ZFhsd1NrRRAB",
-    "place_id": "ChIJXSwobWVZqDsRVhP_pV2cJmE",
-    "store_name": "V Mart Digital (Mobile Wholesale)",
-    "city": "Coimbatore",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-01-13T09:05:48.793Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Kc1FtVlZjWHBMUkdoT1ZIaHRaRlJUZEdscE4wRRAB",
     "place_id": "ChIJLzs1TYJNgzkR_AJgKneNyhE",
     "store_name": "V mart attra banda",
@@ -212865,33 +210860,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aRWFXTnJla0pHYWpWR1Z6SldSVlZYYVZONVFsRRAB",
-    "place_id": "ChIJP3smdgDB5zsRlZtC-vw8ibA",
-    "store_name": "V MART",
-    "city": "Kalyan",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "Best place for monthly ration shopping. Clean and well maintained.",
-    "original_text": "Best place for monthly ration shopping. Clean and well maintained.",
-    "published_at": "2026-01-08T02:41:24.619Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Cleanliness",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Cleanliness"
-    ],
-    "negative_themes": [],
-    "reason": "Best place for monthly ration shopping. Clean and well maintained.",
-    "quote": "Best place for monthly ration shopping. Clean and well maintained.",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGbFMxVkpabkF5ZVZCSE9WUmlXVXhWVDFZdFZWRRAB",
     "place_id": "ChIJY-1WHgA9rjsRddc0KMod6w8",
     "store_name": "V Mart",
@@ -212904,46 +210872,6 @@
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCVFVXMURVV2RUUkZrMWJVdEhhRUV4T1d4blRVRRAB",
-    "place_id": "ChIJP3smdgDB5zsRlZtC-vw8ibA",
-    "store_name": "V MART",
-    "city": "Kalyan",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-01-07T17:31:29.647Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGemFISnVkSFowVFRFdE4zbG9OM2x1ZG5kbVFuYxAB",
-    "place_id": "ChIJIZr-xRhbwDsRE6ihORKFQEM",
-    "store_name": "V mart",
-    "city": "Sarvade",
-    "state": "Maharashtra",
-    "stars": 1,
-    "text": "",
-    "original_text": "",
-    "published_at": "2026-01-07T13:01:05.836Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "negative",
     "theme_sentiments": [],
     "themes": [],
     "negative_themes": [],
@@ -213150,26 +211078,6 @@
     "reason": "Good",
     "quote": "Good",
     "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GZlNUZGpaRzVNVlRCME5sY3lVaTFLZFU5alMzYxAB",
-    "place_id": "ChIJX8nZZQAHDTkRAYTpuY0xfq0",
-    "store_name": "Vmart",
-    "city": "New Delhi, Delhi",
-    "state": "Delhi",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-12-30T19:18:43.324Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1bE1GVnZZbkpyTVVaNVNXeEdRMWhrVUV4M2NtYxAB",
@@ -213446,26 +211354,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214clgxZHBXVEYwYmxKS01rOUJWekJUVlVkalVrRRAB",
-    "place_id": "ChIJrY2yI3W3bTkRkIgOAcHgfUY",
-    "store_name": "V MART",
-    "city": "Jaipur, Jaipur Nagar Nigam Area",
-    "state": "Rajasthan",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-12-21T07:46:27.118Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kR1NEZDBZa015Y0VsVlVrNUlkMDl5WjNkMFMwRRAB",
     "place_id": "ChIJ71fmteUpXDkR3ErEV-Avgpg",
     "store_name": "V mart",
@@ -213491,26 +211379,6 @@
     "reason": "Good staff kavita",
     "quote": "Good staff kavita",
     "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oMVpqUmZTa2hUU2pWZlNIbENOMjFSVldsbVZVRRAB",
-    "place_id": "ChIJy6Zk07b_wDsRmTxSUHsNdZw",
-    "store_name": "V mart",
-    "city": "Ujalaiwadi",
-    "state": "Maharashtra",
-    "stars": 4,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-12-21T04:33:31.863Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kwNVpWWnJaV1pPWkZWRFEydE9TMGR0U2tWcVRsRRAB",
@@ -213944,48 +211812,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sSmJrcHBaMHg0VVVGVGVWOW5iWEpWVUhKdlQxRRAB",
-    "place_id": "ChIJrY2yI3W3bTkRkIgOAcHgfUY",
-    "store_name": "V MART",
-    "city": "Jaipur, Jaipur Nagar Nigam Area",
-    "state": "Rajasthan",
-    "stars": 3,
-    "text": "The billing process was slow... the prices of some clothes are above avg. The staff handling clothes is good but the counter staff is rude.. they should be more friendly towards their customers. The clothes were okey okey. They should give more variety for gen-z !!",
-    "original_text": "The billing process was slow... the prices of some clothes are above avg. The staff handling clothes is good but the counter staff is rude.. they should be more friendly towards their customers. The clothes were okey okey. They should give more variety for gen-z !!",
-    "published_at": "2025-12-14T06:52:41.573Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "neutral",
-    "theme_sentiments": [
-      {
-        "theme": "Billing & Queues",
-        "sentiment": "neutral"
-      },
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "neutral"
-      },
-      {
-        "theme": "Product Availability",
-        "sentiment": "neutral"
-      },
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "neutral"
-      }
-    ],
-    "themes": [
-      "Billing & Queues",
-      "Staff Behaviour",
-      "Product Availability",
-      "Pricing & Value"
-    ],
-    "negative_themes": [],
-    "reason": "The billing process was slow... the prices of some clothes are above avg. The staff handli",
-    "quote": "The billing process was slow... the prices of some clothes are above avg. The staff handling clothes is good but the counter staff is rude..",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR4bDlyS0VBEAE",
     "place_id": "ChIJA-MGkF4LzDsR4_nOpc7mLRs",
     "store_name": "V Mart Stores Narsapur",
@@ -214240,35 +212066,6 @@
     "analysis_model": "gemini-3.5-flash-lite"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xFME1HZDBjWFE1ZEUwNE1ubDBkR1ZKZVV4NGJFRRAB",
-    "place_id": "ChIJN8ZrLQq7eTkRvNocZ6H97ak",
-    "store_name": "V Mart",
-    "city": "Lalitpur",
-    "state": "Uttar Pradesh",
-    "stars": 1,
-    "text": "Customer service by the employees is of negative order, they practice no accountability and reasonablilty.",
-    "original_text": "Customer service by the employees is of negative order, they practice no accountability and reasonablilty.",
-    "published_at": "2025-12-01T07:36:30.859Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "negative",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "negative"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour"
-    ],
-    "negative_themes": [
-      "Staff Behaviour"
-    ],
-    "reason": "Complain about lack of accountability among employees.",
-    "quote": "Customer service by the employees is of negative order",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s0eWFFOTVWVVZoYWpkNGVGTkJSR1pyTWtzd09HYxAB",
     "place_id": "ChIJaT4aTlPh9DkRppjpdOhwvWM",
     "store_name": "V-Mart",
@@ -214431,26 +212228,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1ek15MHhXV0ZYZURGUWNGZHFkVTg0UXpkUkxXYxAB",
-    "place_id": "ChIJicbaD7aPyzsRUg6YRMZh7Vs",
-    "store_name": "V-Mart",
-    "city": "Suraram Colony, Hyderabad",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-11-22T07:17:55.787Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5eFVFeGxPRXd5TTBsblFXNVVTSEpKVVVsUVNYYxAB",
     "place_id": "ChIJ823BNbiXtDsRJ0HDSSHMQ9A",
     "store_name": "V Mart",
@@ -214547,26 +212324,6 @@
     "analysis_model": "gemini-3.5-flash-lite"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201UFJIY3pOVUZ4TWpOcVMyRnlablJMVkVwS1NYYxAB",
-    "place_id": "ChIJ-cKog5L5yzsRtYqn9VZroDY",
-    "store_name": "V MART",
-    "city": "Sangareddy",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-11-17T14:35:29.323Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GcFR6QjRZVVJ3TVRZek9HaFdYMUZ6UTNoNmJrRRAB",
     "place_id": "ChIJA-MGkF4LzDsR4_nOpc7mLRs",
     "store_name": "V Mart Stores Narsapur",
@@ -214607,26 +212364,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tJNFUycFJOMjFxWkVsRlZVbG5WRVZ6TURaaU9FRRAB",
-    "place_id": "ChIJ-cKog5L5yzsRtYqn9VZroDY",
-    "store_name": "V MART",
-    "city": "Sangareddy",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "🥳 good Nice happy 🥳",
-    "original_text": "🥳 good Nice happy 🥳",
-    "published_at": "2025-11-16T08:38:20.821Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Very happy customer.",
-    "quote": "🥳 good Nice happy 🥳",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kUmVWRlhhVVV0WjE5TExXUnhTMGhMTkV4VFMwRRAB",
     "place_id": "ChIJjakTYgAVrjsRfDIlNGuND1c",
     "store_name": "VMart Supermarket",
@@ -214645,26 +212382,6 @@
     "reason": "Very worst experience.",
     "quote": "Very worst",
     "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kSmFEUmFSVEZDUmt4Uk9XVlZPV0ZWY2xwWFpFRRAB",
-    "place_id": "ChIJX8nZZQAHDTkRAYTpuY0xfq0",
-    "store_name": "Vmart",
-    "city": "New Delhi, Delhi",
-    "state": "Delhi",
-    "stars": 1,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-11-15T11:27:21.734Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21RMlQyb3hlRjgzTm05a2FWbHRhVEZOVDFBMlptYxAB",
@@ -214692,26 +212409,6 @@
     "reason": "Prices are reasonable.",
     "quote": "Reasonable prices",
     "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2paWVF6SmFjMmx1VFVSb2JrVm5WamxZVEhWb01HYxAB",
-    "place_id": "ChIJTzj7dqONyzsR4WlyVXJMMLU",
-    "store_name": "V MART",
-    "city": "Kistareddypet, Hyderabad",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-11-11T16:30:38.509Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21nMVRWTndUMFowVVhsSVFqWjVaMHd4VFhaV1EwRRAB",
@@ -215516,61 +213213,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCRUxVaGFRbEZXTlU5eU1qaHpZV3RZYzJkV1NVRRAB",
-    "place_id": "ChIJO0MB52wjDTkRtLk_tpVLg40",
-    "store_name": "V Mart Luggage Bags Counter",
-    "city": "Gurugram",
-    "state": "Haryana",
-    "stars": 5,
-    "text": "Good",
-    "original_text": "Good",
-    "published_at": "2025-10-14T16:03:57.861Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Short positive review.",
-    "quote": "Good",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxc2NWbG9XSGRKVVVjeFdFVnBZVVptWVcxMWMzYxAB",
-    "place_id": "ChIJP3smdgDB5zsRlZtC-vw8ibA",
-    "store_name": "V MART",
-    "city": "Kalyan",
-    "state": "Maharashtra",
-    "stars": 1,
-    "text": "Less customer value. Just opened the store. Congested place. Way of communication not good.",
-    "original_text": "Less customer value. Just opened the store. Congested place. Way of communication not good.",
-    "published_at": "2025-10-12T17:20:33.292Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "negative",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "negative"
-      },
-      {
-        "theme": "Cleanliness",
-        "sentiment": "negative"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour",
-      "Cleanliness"
-    ],
-    "negative_themes": [
-      "Staff Behaviour",
-      "Cleanliness"
-    ],
-    "reason": "Complained about poor communication, congested place, and low customer value.",
-    "quote": "Less customer value. Just opened the store. Congested place. Way of communication not good.",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sNmFGWjRMVEJCY3pneFZWWnZjME5xVkV4R2FIYxAB",
     "place_id": "ChIJ-XzkqxYZrjsRvkN69rYs0-g",
     "store_name": "V-Mart",
@@ -215801,26 +213443,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25nM1dscFZlRGM0V0VwMVlWcEROemRsUWxCbGNHYxAB",
-    "place_id": "ChIJy6Zk07b_wDsRmTxSUHsNdZw",
-    "store_name": "V mart",
-    "city": "Ujalaiwadi",
-    "state": "Maharashtra",
-    "stars": 4,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-10-04T08:36:49.599Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twaFZHTjNSVkZFU2xKblRWRjVjbFphTjFaWFptYxAB",
     "place_id": "ChIJXyoVm-eXyzsRl_SPxrRjgiM",
     "store_name": "V Mart",
@@ -216036,33 +213658,6 @@
     "analysis_model": "gemini-3.5-flash-lite"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tNME0yRlJNRkptT0d4VVlrZExTMDV1UkZOUmMzYxAB",
-    "place_id": "ChIJZ7UtWbBLTToRYQ9SJpHszI0",
-    "store_name": "V Mart Wholesale & Retail",
-    "city": "Tirupati",
-    "state": "Andhra Pradesh",
-    "stars": 5,
-    "text": "Nice behaviour with customer. Nice experience with owner",
-    "original_text": "Nice behaviour with customer. Nice experience with owner",
-    "published_at": "2025-09-25T09:44:48.374Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour"
-    ],
-    "negative_themes": [],
-    "reason": "Appreciated the nice behavior and owner.",
-    "quote": "Nice behaviour with customer. Nice experience with owner",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWMFExbzFRMUJ3TW1GbVJVeDZjREEwVGpOMFUyYxAB",
     "place_id": "ChIJbQ3r-9JDqTsRL2gMsSg7nhc",
     "store_name": "Vmart-Vela Mobile Accessories",
@@ -216112,26 +213707,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2025-09-23T09:21:18.875Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OTGJrUmhWRkoxUzI5NU1WSnBkR3cxU1VwdlUyYxAB",
-    "place_id": "ChIJw_owcgBbWjcR4CAeNBzcaXs",
-    "store_name": "V-Mart Building, Colony Bazar",
-    "city": "Guwahati",
-    "state": "Assam",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-09-22T09:15:00.315Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -216276,26 +213851,6 @@
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GWFNHUk9SM2xOVFRCc1oxZDBRVWxaYlRKMFlXYxAB",
-    "place_id": "ChIJoU-PFe6rBTsRBoLBgSIoTV4",
-    "store_name": "V-MART",
-    "city": "Padanthalumoodu, Kaliyakkavilai",
-    "state": "Tamil Nadu",
-    "stars": 1,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-09-14T10:33:11.002Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "negative",
     "theme_sentiments": [],
     "themes": [],
     "negative_themes": [],
@@ -216458,26 +214013,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0NVgwVlhRWGhXT0RZM01WVlZkbWgyU0VGRWMxRRAB",
-    "place_id": "ChIJa-vaYgDB1DsRxpNGYkgcAUQ",
-    "store_name": "V mart",
-    "city": "Nagpur",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "Good",
-    "original_text": "Good",
-    "published_at": "2025-09-09T13:33:09.640Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Short positive feedback.",
-    "quote": "Good",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21wU1NEaDVhbVl0VkhRdFJsWmpRM2d0UTNGdk9IYxAB",
     "place_id": "ChIJjakTYgAVrjsRfDIlNGuND1c",
     "store_name": "VMart Supermarket",
@@ -216498,26 +214033,6 @@
     "analysis_model": "gemini-3.5-flash-lite"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CNFZWcGtTRTlqUzFSNmNXcEdiM3AyU0VFeVdXYxAB",
-    "place_id": "ChIJN8ZrLQq7eTkRvNocZ6H97ak",
-    "store_name": "V Mart",
-    "city": "Lalitpur",
-    "state": "Uttar Pradesh",
-    "stars": 4,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-09-09T07:49:51.065Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWMFlVNXRRMnMyYm5sVFltNWZhWFF3U25CT1YzYxAB",
     "place_id": "ChIJCY6UmwFdUjoRRK4aHrJWCB4",
     "store_name": "V Mart Supermarket",
@@ -216530,26 +214045,6 @@
     "likes": 0,
     "has_text": false,
     "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pnM05WRklabFJyVVZsemIyMXVabEpZVW1KbmExRRAB",
-    "place_id": "ChIJ27bQ7UARtzsRH5ZmlMR5l74",
-    "store_name": "V-Mart",
-    "city": "Ballari",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-09-07T12:53:19.564Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
     "theme_sentiments": [],
     "themes": [],
     "negative_themes": [],
@@ -216870,53 +214365,6 @@
     "reason": null,
     "quote": null,
     "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poSGVFSnliakF3UXpWMGVWbDZYME5vY1dGME1WRRAB",
-    "place_id": "ChIJoWEcQ49dUjoRihqGo1C8Cd8",
-    "store_name": "V Mart Store",
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-08-13T06:33:08.377Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WV01rUk1VMU5uT1VwNlNEZDRkVU5TWVhaQlpHYxAB",
-    "place_id": "ChIJv-pOAcTdPzkRtvUw0XJoA-o",
-    "store_name": "V Mart",
-    "city": "Bikaner, Bikaner City",
-    "state": "Rajasthan",
-    "stars": 5,
-    "text": "Good sharda",
-    "original_text": "Good sharda",
-    "published_at": "2025-08-12T14:56:47.818Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour"
-    ],
-    "negative_themes": [],
-    "reason": "Appreciated staff member Sharda.",
-    "quote": "Good sharda",
-    "analysis_model": "gemini-3.5-flash-lite"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21VMGQxaEhOa016VnpGMmJrRjFVUzE2UWtKcE1VRRAB",
@@ -217967,26 +215415,6 @@
     "analysis_model": "gemini-3.5-flash-lite"
   },
   {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkeGEyUXpSMnRYZFRkMVlYUXpaMXBCT1doblQxRRAB",
-    "place_id": "ChIJN8ZrLQq7eTkRvNocZ6H97ak",
-    "store_name": "V Mart",
-    "city": "Lalitpur",
-    "state": "Uttar Pradesh",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-07-12T11:26:14.907Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VMTFh4LWlpenRfZXR3RRAB",
     "place_id": "ChIJmTXGFmAnNjoRFshLeVMxoFA",
     "store_name": "V MART",
@@ -218075,26 +215503,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2025-07-10T05:02:42.960Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21rMFpEZzFXbFZXZUZOTFNsQlZXSGhvTVMxWFVWRRAB",
-    "place_id": "ChIJ_S66e-dxrDsRcsLQQX1eWtI",
-    "store_name": "V-MART",
-    "city": "Mekalanayakanahalli, Tenkaraikottai",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-07-09T15:24:31.800Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -218245,26 +215653,6 @@
     "reason": "Amazing clothes available at V Mart Pulwama.",
     "quote": "Amazing cloths\nV mart pulwama",
     "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Rd1dXbHJkblZmVDNkaFNFeE5VMkZLU0RRd1JYYxAB",
-    "place_id": "ChIJaQIicl29yzsRCgnWAkpJXMg",
-    "store_name": "V-Mart Mailardevpally (Venkateshwara Mart) super market",
-    "city": "Mailardevpally, Hyderabad",
-    "state": "Telangana",
-    "stars": 4,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-07-03T19:54:48.284Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1aVdtSXRaVnBKZW1GSmVFNDNZV0UyWkRCSmVuYxAB",
@@ -219111,46 +216499,6 @@
     "analysis_model": "gemini-3.5-flash-lite"
   },
   {
-    "review_id": "ChdDSUhNMG9nS0VLZVRzNXZhNS02QTd3RRAB",
-    "place_id": "ChIJ21BJvdvjATsRi6C2rubpnu4",
-    "store_name": "V MART",
-    "city": "Rameswaram",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-06-02T07:26:21.130Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VNR1BzZlNMbjlmaFNnEAE",
-    "place_id": "ChIJO0MB52wjDTkRtLk_tpVLg40",
-    "store_name": "V Mart Luggage Bags Counter",
-    "city": "Gurugram",
-    "state": "Haryana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-05-30T12:59:23.075Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VKNmh5YW15bzlfeUVBEAE",
     "place_id": "ChIJFxN3K3YPsDsRKbcOiGolR7c",
     "store_name": "V-MART",
@@ -219542,33 +216890,6 @@
     "reason": null,
     "quote": null,
     "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNZNU1EUXBRRRAB",
-    "place_id": "ChIJyzBXKQDh9DkRbNaBYP-whR0",
-    "store_name": "V mart",
-    "city": "Ranchi",
-    "state": "Jharkhand",
-    "stars": 5,
-    "text": "Helpful staff.....aruna",
-    "original_text": "Helpful staff.....aruna",
-    "published_at": "2025-05-01T13:44:46.305Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour"
-    ],
-    "negative_themes": [],
-    "reason": "Helpful staff member Aruna.",
-    "quote": "Helpful staff.....aruna",
-    "analysis_model": "gemini-3.5-flash-lite"
   },
   {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnTURveDV5ajFnRRAB",
@@ -220289,26 +217610,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnTUR3NGVDdDVRRRAB",
-    "place_id": "ChIJTVyIfAAJrTsR-QBCdL8OQvE",
-    "store_name": "V MART - AMBUR",
-    "city": "Ambur",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-03-26T12:14:36.358Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnTUR3M042bTRBRRAB",
     "place_id": "ChIJ5US6R4j7DDkRzaNdc04qGuU",
     "store_name": "V-Mart",
@@ -220825,26 +218126,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnTURnd2FfQlZBEAE",
-    "place_id": "ChIJTzj7dqONyzsR4WlyVXJMMLU",
-    "store_name": "V MART",
-    "city": "Kistareddypet, Hyderabad",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-02-25T07:11:44.170Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnTURnNHVTQ09REAE",
     "place_id": "ChIJxTsdzF0JPDoRjO1WQVN75YE",
     "store_name": "V MART",
@@ -220899,26 +218180,6 @@
     "reason": "Unhappy with a female staff member's behavior.",
     "quote": "There is an women I didn't like her behavior",
     "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnTUNndTZXek9REAE",
-    "place_id": "ChIJkSg0A6mZ5zsRhOmgATRpXRM",
-    "store_name": "V-mart wholesale",
-    "city": "Padgha",
-    "state": "Maharashtra",
-    "stars": 4,
-    "text": "",
-    "original_text": "",
-    "published_at": "2025-02-21T04:08:26.567Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnTUNnNmN2R1lBEAE",
@@ -221128,33 +218389,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURfNjdqdDRBRRAB",
-    "place_id": "ChIJbxbEbgCxHToRT7PjN__nZ08",
-    "store_name": "V Mart",
-    "city": "Baripada",
-    "state": "Odisha",
-    "stars": 5,
-    "text": "Very good and nice service",
-    "original_text": "Very good and nice service",
-    "published_at": "2025-01-27T07:00:58.353Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour"
-    ],
-    "negative_themes": [],
-    "reason": "Very good and nice service.",
-    "quote": "Very good and nice service",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURfZzZhY0lREAE",
     "place_id": "ChIJs8pK9MVzPDoRvjxajPcK1Ww",
     "store_name": "V mart",
@@ -221173,26 +218407,6 @@
     "reason": null,
     "quote": null,
     "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURfdG91dEJnEAE",
-    "place_id": "ChIJaQIicl29yzsRCgnWAkpJXMg",
-    "store_name": "V-Mart Mailardevpally (Venkateshwara Mart) super market",
-    "city": "Mailardevpally, Hyderabad",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "You are beautiful restaurant go to family breakfast",
-    "original_text": "You are beautiful restaurant go to family breakfast",
-    "published_at": "2025-01-24T03:51:51.013Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "You are beautiful restaurant go to family breakfast",
-    "quote": "You are beautiful restaurant go to family breakfast",
-    "analysis_model": "keyword-rules"
   },
   {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURfX0k3em93RRAB",
@@ -221316,26 +218530,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURmbS1uZV93RRAB",
-    "place_id": "ChIJN8ZrLQq7eTkRvNocZ6H97ak",
-    "store_name": "V Mart",
-    "city": "Lalitpur",
-    "state": "Uttar Pradesh",
-    "stars": 5,
-    "text": "Sanjay",
-    "original_text": "Sanjay",
-    "published_at": "2025-01-10T12:16:43.460Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "neutral",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Generic name review with no theme mentioned.",
-    "quote": "Sanjay",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURmeGUyaXp3RRAB",
     "place_id": "ChIJQ5x-93oJrjsRtZL8BZrbICg",
     "store_name": "V MART wholesale",
@@ -221436,46 +218630,6 @@
     "analysis_model": "gemini-3.5-flash-lite"
   },
   {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR2dkpHdy1RRRAB",
-    "place_id": "ChIJoU-PFe6rBTsRBoLBgSIoTV4",
-    "store_name": "V-MART",
-    "city": "Padanthalumoodu, Kaliyakkavilai",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "Very good",
-    "original_text": "Very good",
-    "published_at": "2024-12-18T15:07:07.111Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Short generic positive feedback.",
-    "quote": "Very good",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN2M19tSUtREAE",
-    "place_id": "ChIJTzj7dqONyzsR4WlyVXJMMLU",
-    "store_name": "V MART",
-    "city": "Kistareddypet, Hyderabad",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-12-16T07:18:37.478Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN2N2ZUODBBRRAB",
     "place_id": "ChIJQ5x-93oJrjsRtZL8BZrbICg",
     "store_name": "V MART wholesale",
@@ -221494,38 +218648,6 @@
     "reason": null,
     "quote": null,
     "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN2OGVfMTRRRRAB",
-    "place_id": "ChIJTVyIfAAJrTsR-QBCdL8OQvE",
-    "store_name": "V MART - AMBUR",
-    "city": "Ambur",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "Low price with high quality products better then others shops and we have good parking lot feel free to shop",
-    "original_text": "Low price with high quality products better then others shops and we have good parking lot feel free to shop",
-    "published_at": "2024-12-12T06:04:09.280Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Parking",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Pricing & Value",
-      "Parking"
-    ],
-    "negative_themes": [],
-    "reason": "Low prices, high quality products, and a good parking lot.",
-    "quote": "Low price with high quality products better then others shops and we have good parking lot",
-    "analysis_model": "gemini-3.5-flash-lite"
   },
   {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN2Z1pINkJnEAE",
@@ -221947,26 +219069,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUMzeThfME1nEAE",
-    "place_id": "ChIJGUvvI5RZqDsR75OlZU59U3k",
-    "store_name": "V-Mart",
-    "city": "Coimbatore",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-11-09T07:47:28.853Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMzeW9hN3BnRRAB",
     "place_id": "ChIJLzs1TYJNgzkR_AJgKneNyhE",
     "store_name": "V mart attra banda",
@@ -222107,86 +219209,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURYNHZiZ3pRRRAB",
-    "place_id": "ChIJTVyIfAAJrTsR-QBCdL8OQvE",
-    "store_name": "V MART - AMBUR",
-    "city": "Ambur",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-10-25T14:29:33.193Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURYNHF6R0t3EAE",
-    "place_id": "ChIJTVyIfAAJrTsR-QBCdL8OQvE",
-    "store_name": "V MART - AMBUR",
-    "city": "Ambur",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-10-25T14:06:53.122Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURYbE5TUVdnEAE",
-    "place_id": "ChIJ21BJvdvjATsRi6C2rubpnu4",
-    "store_name": "V MART",
-    "city": "Rameswaram",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-10-24T13:54:40.318Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURYbE9DZWlBRRAB",
-    "place_id": "ChIJ21BJvdvjATsRi6C2rubpnu4",
-    "store_name": "V MART",
-    "city": "Rameswaram",
-    "state": "Tamil Nadu",
-    "stars": 4,
-    "text": "Good effort ,nice quality,🤙❤️",
-    "original_text": "Good effort ,nice quality,🤙❤️",
-    "published_at": "2024-10-24T13:36:35.443Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Good effort and nice product quality.",
-    "quote": "Good effort ,nice quality,🤙❤️",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURYb0xEbFBBEAE",
     "place_id": "ChIJXyoVm-eXyzsRl_SPxrRjgiM",
     "store_name": "V Mart",
@@ -222320,38 +219342,6 @@
     "reason": null,
     "quote": null,
     "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNYN0lfbXRBRRAB",
-    "place_id": "ChIJkYuY7bMdYzkRVVZZvpCaICY",
-    "store_name": "v mart care",
-    "city": "Indore",
-    "state": "Madhya Pradesh",
-    "stars": 4,
-    "text": "Good grocery mart,awailble item for reasnable price ,cloth,grocery",
-    "original_text": "Good grocery mart,awailble item for reasnable price ,cloth,grocery",
-    "published_at": "2024-10-14T03:36:42.425Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Product Availability",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Pricing & Value",
-      "Product Availability"
-    ],
-    "negative_themes": [],
-    "reason": "Good grocery and clothing mart with reasonable prices.",
-    "quote": "Good grocery mart,awailble item for reasnable price ,cloth,grocery",
-    "analysis_model": "gemini-3.5-flash-lite"
   },
   {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURudThfWmZBEAE",
@@ -222556,26 +219546,6 @@
     "likes": 0,
     "has_text": false,
     "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNuNzVYZmpnRRAB",
-    "place_id": "ChIJbxbEbgCxHToRT7PjN__nZ08",
-    "store_name": "V Mart",
-    "city": "Baripada",
-    "state": "Odisha",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-10-01T12:42:53.405Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
     "theme_sentiments": [],
     "themes": [],
     "negative_themes": [],
@@ -222887,38 +219857,6 @@
     "reason": null,
     "quote": null,
     "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURIMGNIemJBEAE",
-    "place_id": "ChIJ21BJvdvjATsRi6C2rubpnu4",
-    "store_name": "V MART",
-    "city": "Rameswaram",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "Ambience is good. Availability of products is good. Product range and quality is good. Responding to customers and their queries are satisfactory. Overall recommended store.",
-    "original_text": "Ambience is good. Availability of products is good. Product range and quality is good. Responding to customers and their queries are satisfactory. Overall recommended store.",
-    "published_at": "2024-09-17T04:42:29.035Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Product Availability",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Product Availability",
-      "Staff Behaviour"
-    ],
-    "negative_themes": [],
-    "reason": "Good ambience, product range, quality, and staff response.",
-    "quote": "Ambience is good. Availability of products is good. Product range and quality is good.",
-    "analysis_model": "gemini-3.5-flash-lite"
   },
   {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNIczZxRXVRRRAB",
@@ -223253,46 +220191,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ3dklPNE1BEAE",
-    "place_id": "ChIJoWEcQ49dUjoRihqGo1C8Cd8",
-    "store_name": "V Mart Store",
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "stars": 1,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-08-22T12:39:23.240Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ3a0xmaklnEAE",
-    "place_id": "ChIJbxbEbgCxHToRT7PjN__nZ08",
-    "store_name": "V Mart",
-    "city": "Baripada",
-    "state": "Odisha",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-08-20T08:29:53.607Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM3d3FlS2tnRRAB",
     "place_id": "ChIJCY6UmwFdUjoRRK4aHrJWCB4",
     "store_name": "V Mart Supermarket",
@@ -223513,107 +220411,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNidk9uTDFRRRAB",
-    "place_id": "ChIJ21BJvdvjATsRi6C2rubpnu4",
-    "store_name": "V MART",
-    "city": "Rameswaram",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "Best things in best quality available in v mart included with amzing discount all grocery things are available in best price",
-    "original_text": "Best things in best quality available in v mart included with amzing discount all grocery things are available in best price",
-    "published_at": "2024-07-24T16:33:06.717Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Product Availability",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Pricing & Value",
-      "Product Availability"
-    ],
-    "negative_themes": [],
-    "reason": "Praised good quality, amazing discounts, and grocery availability.",
-    "quote": "Best things in best quality available in v mart included with amzing discount",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNiNVA2Q0FREAE",
-    "place_id": "ChIJ21BJvdvjATsRi6C2rubpnu4",
-    "store_name": "V MART",
-    "city": "Rameswaram",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "Best retail and wholesale shop at rameshwaram<br>All grocery products available in v mart",
-    "original_text": "Best retail and wholesale shop at rameshwaram<br>All grocery products available in v mart",
-    "published_at": "2024-07-23T15:46:14.750Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Product Availability",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Product Availability"
-    ],
-    "negative_themes": [],
-    "reason": "Appreciated the availability of all grocery products.",
-    "quote": "All grocery products available in v mart",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNiaElxRVZREAE",
-    "place_id": "ChIJoU-PFe6rBTsRBoLBgSIoTV4",
-    "store_name": "V-MART",
-    "city": "Padanthalumoodu, Kaliyakkavilai",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "I'm a regular customer. Located just nearby the Padanthalumoodu bus stop  and opposite the Padanthalumoodu Bus Depot. Parking is available outside the shop.The staff is very friendly and willing to help. Most of the essentials are available here, and the price is also somewhat discounted, which is good. Would recommend.",
-    "original_text": "I'm a regular customer. Located just nearby the Padanthalumoodu bus stop  and opposite the Padanthalumoodu Bus Depot. Parking is available outside the shop.The staff is very friendly and willing to help. Most of the essentials are available here, and the price is also somewhat discounted, which is good. Would recommend.",
-    "published_at": "2024-07-23T10:16:54.854Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Parking",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Product Availability",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Parking",
-      "Staff Behaviour",
-      "Product Availability",
-      "Pricing & Value"
-    ],
-    "negative_themes": [],
-    "reason": "Praised friendly staff, available parking, stocked essentials, and discounts.",
-    "quote": "Parking is available outside the shop.The staff is very friendly and willing to help.",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNid05ubU9nEAE",
     "place_id": "ChIJN5u3wzuuuTsRf_BCnbAJrFw",
     "store_name": "V-Mart Super Market",
@@ -223634,33 +220431,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURyM2REWjFnRRAB",
-    "place_id": "ChIJ_S66e-dxrDsRcsLQQX1eWtI",
-    "store_name": "V-MART",
-    "city": "Mekalanayakanahalli, Tenkaraikottai",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "Superb Quality products. You can get everything anytime you go here",
-    "original_text": "Superb Quality products. You can get everything anytime you go here",
-    "published_at": "2024-07-19T10:28:24.156Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Product Availability",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Product Availability"
-    ],
-    "negative_themes": [],
-    "reason": "High quality products always available.",
-    "quote": "Superb Quality products. You can get everything anytime you go here",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURya3VQdm1BRRAB",
     "place_id": "ChIJmTXGFmAnNjoRFshLeVMxoFA",
     "store_name": "V MART",
@@ -223678,33 +220448,6 @@
     "negative_themes": [],
     "reason": "Short positive review about products.",
     "quote": "Excellent good products",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURyNUtDc0lnEAE",
-    "place_id": "ChIJw_owcgBbWjcR4CAeNBzcaXs",
-    "store_name": "V-Mart Building, Colony Bazar",
-    "city": "Guwahati",
-    "state": "Assam",
-    "stars": 5,
-    "text": "Nice Store & employees are very supportive.",
-    "original_text": "Nice Store & employees are very supportive.",
-    "published_at": "2024-07-15T06:02:52.354Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour"
-    ],
-    "negative_themes": [],
-    "reason": "Store is nice and employees are very supportive.",
-    "quote": "Nice Store & employees are very supportive.",
     "analysis_model": "gemini-3.5-flash-lite"
   },
   {
@@ -223797,26 +220540,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2024-07-04T11:45:50.075Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNMM2ZLWVRBEAE",
-    "place_id": "ChIJkYuY7bMdYzkRVVZZvpCaICY",
-    "store_name": "v mart care",
-    "city": "Indore",
-    "state": "Madhya Pradesh",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-06-22T10:53:12.703Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -224017,26 +220740,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURUcS0tQW1BRRAB",
-    "place_id": "ChIJkSg0A6mZ5zsRhOmgATRpXRM",
-    "store_name": "V-mart wholesale",
-    "city": "Padgha",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-05-28T05:43:05.556Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURUdGVMTE93EAE",
     "place_id": "ChIJ20mpPU1XrDsR1vnw_Ny1TWY",
     "store_name": "V Mart super market",
@@ -224049,26 +220752,6 @@
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURUdWUtd05BEAE",
-    "place_id": "ChIJOdVmewVPXDkR9XvT7yebrtU",
-    "store_name": "V MART Showroom",
-    "city": "Visnagar",
-    "state": "Gujarat",
-    "stars": 1,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-05-26T02:17:00.600Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "negative",
     "theme_sentiments": [],
     "themes": [],
     "negative_themes": [],
@@ -224243,33 +220926,6 @@
     "analysis_model": "gemini-3.5-flash-lite"
   },
   {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNUME91cEJREAE",
-    "place_id": "ChIJhX4cO9yrwTsRZ6ZQzcwn9go",
-    "store_name": "V MART AND PLASTIC HOUSE",
-    "city": "Vakare",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "This is the very best plastic house. You get here many varieties of kitchenware, clinicware, gift article, toys, stationery, crockery, seasonally items, china clay items. Very huge variety of items found here.",
-    "original_text": "This is the very best plastic house. You get here many varieties of kitchenware, clinicware, gift article, toys, stationery, crockery, seasonally items, china clay items. Very huge variety of items found here.",
-    "published_at": "2024-05-10T02:35:22.399Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Product Availability",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Product Availability"
-    ],
-    "negative_themes": [],
-    "reason": "Huge variety of household items available.",
-    "quote": "Very huge variety of items found here.",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURqLThUWDRBRRAB",
     "place_id": "ChIJv7zUWfhvDjkRfqR-OVQWbnc",
     "store_name": "V-Mart",
@@ -224279,26 +220935,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2024-05-08T02:12:04.387Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURqd29tczBBRRAB",
-    "place_id": "ChIJO0MB52wjDTkRtLk_tpVLg40",
-    "store_name": "V Mart Luggage Bags Counter",
-    "city": "Gurugram",
-    "state": "Haryana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-05-01T00:32:08.322Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -224414,26 +221050,6 @@
     "likes": 0,
     "has_text": false,
     "sentiment": "neutral",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUREMXJMMG53RRAB",
-    "place_id": "ChIJEyE1cwCZyzsRCghkP2UmJQE",
-    "store_name": "V MART wholesale K/G stores",
-    "city": "Hyderabad",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-04-09T04:15:48.403Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
     "theme_sentiments": [],
     "themes": [],
     "negative_themes": [],
@@ -224626,26 +221242,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ5cXNMNGp3RRAB",
-    "place_id": "ChIJkYuY7bMdYzkRVVZZvpCaICY",
-    "store_name": "v mart care",
-    "city": "Indore",
-    "state": "Madhya Pradesh",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-03-15T11:27:58.538Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ5aXZpZVpBEAE",
     "place_id": "ChIJN5u3wzuuuTsRf_BCnbAJrFw",
     "store_name": "V-Mart Super Market",
@@ -224695,26 +221291,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2024-03-04T15:42:56.806Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM5NlBPMTFBRRAB",
-    "place_id": "ChIJy0gKC8JLTToREDb7o55tCiY",
-    "store_name": "VMART",
-    "city": "Vedantha Puram",
-    "state": "Andhra Pradesh",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-03-01T06:25:28.741Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -224786,38 +221362,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNkbTl6RnNRRRAB",
-    "place_id": "ChIJEyE1cwCZyzsRCghkP2UmJQE",
-    "store_name": "V MART wholesale K/G stores",
-    "city": "Hyderabad",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "All are available at reasonable rates",
-    "original_text": "All are available at reasonable rates",
-    "published_at": "2024-02-18T13:16:52.320Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Product Availability",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Pricing & Value",
-      "Product Availability"
-    ],
-    "negative_themes": [],
-    "reason": "All items available at reasonable rates.",
-    "quote": "All are available at reasonable rates",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNkeXJiQUZnEAE",
     "place_id": "ChIJ20mpPU1XrDsR1vnw_Ny1TWY",
     "store_name": "V Mart super market",
@@ -224838,26 +221382,6 @@
     "analysis_model": "gemini-3.5-flash-lite"
   },
   {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNCbi1pZm5BRRAB",
-    "place_id": "ChIJxZwcMH_b5zsRE9DwrAp6pd0",
-    "store_name": "V Mart",
-    "city": "Kaladhonda, Navi Mumbai",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "All rice grains and pulses are in best qualities 👌🏻",
-    "original_text": "All rice grains and pulses are in best qualities 👌🏻",
-    "published_at": "2024-02-13T04:32:26.853Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "All rice grains and pulses are in best qualities 👌🏻",
-    "quote": "All rice grains and pulses are in best qualities 👌🏻",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNkeEozV0ZnEAE",
     "place_id": "ChIJ20mpPU1XrDsR1vnw_Ny1TWY",
     "store_name": "V Mart super market",
@@ -224867,26 +221391,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2024-02-12T02:47:05.830Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNkbU1iMmtRRRAB",
-    "place_id": "ChIJy6Zk07b_wDsRmTxSUHsNdZw",
-    "store_name": "V mart",
-    "city": "Ujalaiwadi",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-02-11T07:31:56.519Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -224985,26 +221489,6 @@
     "reason": "Complained about no home delivery and higher prices.",
     "quote": "They charge more than any other supermarket, please don't visit this place.",
     "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR0dnJQdmdRRRAB",
-    "place_id": "ChIJaQIicl29yzsRCgnWAkpJXMg",
-    "store_name": "V-Mart Mailardevpally (Venkateshwara Mart) super market",
-    "city": "Mailardevpally, Hyderabad",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-02-04T20:33:22.732Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
   },
   {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR0LXVLQXlBRRAB",
@@ -225125,46 +221609,6 @@
     "reason": null,
     "quote": null,
     "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNOd0pmZ0tREAE",
-    "place_id": "ChIJy0gKC8JLTToREDb7o55tCiY",
-    "store_name": "VMART",
-    "city": "Vedantha Puram",
-    "state": "Andhra Pradesh",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2024-01-11T06:57:56.156Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMxczZHZC1BRRAB",
-    "place_id": "ChIJkYuY7bMdYzkRVVZZvpCaICY",
-    "store_name": "v mart care",
-    "city": "Indore",
-    "state": "Madhya Pradesh",
-    "stars": 5,
-    "text": "Jai Mata at",
-    "original_text": "Jai Mata di",
-    "published_at": "2024-01-03T11:25:49.713Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Devotional greeting.",
-    "quote": "Jai Mata at",
-    "analysis_model": "gemini-3.5-flash-lite"
   },
   {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUMxdGI3Q05nEAE",
@@ -226326,26 +222770,6 @@
     "analysis_model": "gemini-3.5-flash-lite"
   },
   {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ1dW95M3NBRRAB",
-    "place_id": "ChIJy0gKC8JLTToREDb7o55tCiY",
-    "store_name": "VMART",
-    "city": "Vedantha Puram",
-    "state": "Andhra Pradesh",
-    "stars": 5,
-    "text": "Nice store",
-    "original_text": "Nice store",
-    "published_at": "2023-10-23T10:51:44.109Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Nice store.",
-    "quote": "Nice store",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ1dXVTRC1RRRAB",
     "place_id": "ChIJpUqOwavLMjoRvCihywji914",
     "store_name": "V MART",
@@ -226435,43 +222859,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ1c00teU13EAE",
-    "place_id": "ChIJGUvvI5RZqDsR75OlZU59U3k",
-    "store_name": "V-Mart",
-    "city": "Coimbatore",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "Price affordable, excellent customer services,<br>Collection is very good",
-    "original_text": "Price affordable, excellent customer services,<br>Collection is very good",
-    "published_at": "2023-10-19T07:09:58.663Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      },
-      {
-        "theme": "Product Availability",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Pricing & Value",
-      "Staff Behaviour",
-      "Product Availability"
-    ],
-    "negative_themes": [],
-    "reason": "Affordable prices, great service and collections.",
-    "quote": "Price affordable, excellent customer services, Collection is very good",
-    "analysis_model": "gemini-3.5-flash-lite"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM1ejdQWi1BRRAB",
     "place_id": "ChIJT-Pr9pkBSzoRGUlEx8WutyA",
     "store_name": "V mart",
@@ -226508,26 +222895,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2023-10-16T20:22:03.669Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUM1OFlEREZREAE",
-    "place_id": "ChIJkSg0A6mZ5zsRhOmgATRpXRM",
-    "store_name": "V-mart wholesale",
-    "city": "Padgha",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2023-10-15T07:17:39.536Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -226615,66 +222982,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2023-10-06T08:12:46.603Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURacGRLR1N3EAE",
-    "place_id": "ChIJkYuY7bMdYzkRVVZZvpCaICY",
-    "store_name": "v mart care",
-    "city": "Indore",
-    "state": "Madhya Pradesh",
-    "stars": 1,
-    "text": "",
-    "original_text": "",
-    "published_at": "2023-10-05T04:48:27.662Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURaeGFmNVNBEAE",
-    "place_id": "ChIJ_S66e-dxrDsRcsLQQX1eWtI",
-    "store_name": "V-MART",
-    "city": "Mekalanayakanahalli, Tenkaraikottai",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2023-10-05T02:41:15.627Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURaeXB6R2JREAE",
-    "place_id": "ChIJkYuY7bMdYzkRVVZZvpCaICY",
-    "store_name": "v mart care",
-    "city": "Indore",
-    "state": "Madhya Pradesh",
-    "stars": 5,
-    "text": "Ok",
-    "original_text": "Ok",
-    "published_at": "2023-09-28T12:48:20.030Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -226943,26 +223250,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNwdE1iSE1REAE",
-    "place_id": "ChIJkYuY7bMdYzkRVVZZvpCaICY",
-    "store_name": "v mart care",
-    "city": "Indore",
-    "state": "Madhya Pradesh",
-    "stars": 3,
-    "text": "Need some more facilities",
-    "original_text": "Need some more facilities",
-    "published_at": "2023-07-29T15:18:36.211Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "neutral",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Need some more facilities",
-    "quote": "Need some more facilities",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNwaEpTQV93RRAB",
     "place_id": "ChIJT-Pr9pkBSzoRGUlEx8WutyA",
     "store_name": "V mart",
@@ -227072,53 +223359,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2023-07-13T14:38:49.853Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURCaXBteV9RRRAB",
-    "place_id": "ChIJxZwcMH_b5zsRE9DwrAp6pd0",
-    "store_name": "V Mart",
-    "city": "Kaladhonda, Navi Mumbai",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "Good quality off grocery and good in the reasonable price be visited...🙏",
-    "original_text": "Good quality off grocery and good in the reasonable price be visited...🙏",
-    "published_at": "2023-07-10T00:07:56.056Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Pricing & Value"
-    ],
-    "negative_themes": [],
-    "reason": "Good quality off grocery and good in the reasonable price be visited...🙏",
-    "quote": "Good quality off grocery and good in the reasonable price be visited...🙏",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNKX1lDWHlBRRAB",
-    "place_id": "ChIJOdVmewVPXDkR9XvT7yebrtU",
-    "store_name": "V MART Showroom",
-    "city": "Visnagar",
-    "state": "Gujarat",
-    "stars": 4,
-    "text": "",
-    "original_text": "",
-    "published_at": "2023-07-03T12:43:54.272Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -227264,26 +223504,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNKNUlyQU93EAE",
-    "place_id": "ChIJt-n6gUCbQjkRTu6xgD_eKDk",
-    "store_name": "V-MART",
-    "city": "Bali",
-    "state": "Rajasthan",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2023-06-21T09:53:36.438Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNKc012SGd3RRAB",
     "place_id": "ChIJv_rw9h1j1jsRcsi0TgkBgJU",
     "store_name": "V-Mart",
@@ -227389,53 +223609,6 @@
     "reason": null,
     "quote": null,
     "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN4ci1tREZREAE",
-    "place_id": "ChIJm7jE7iZZSzoR9ZiG5HAuiqk",
-    "store_name": "V mart",
-    "city": "Viinjamur, Vinjamur",
-    "state": "Andhra Pradesh",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2023-05-29T07:34:49.419Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN4blpxUXpBRRAB",
-    "place_id": "ChIJaQIicl29yzsRCgnWAkpJXMg",
-    "store_name": "V-Mart Mailardevpally (Venkateshwara Mart) super market",
-    "city": "Mailardevpally, Hyderabad",
-    "state": "Telangana",
-    "stars": 5,
-    "text": "Super market - One store for all your groceries  needs good quality , reasonable price, it's located back side lane to Raghavandra hospital, Mallardevpally,katden",
-    "original_text": "Super market - One store for all your groceries  needs good quality , reasonable price, it's located back side lane to Raghavandra hospital, Mallardevpally,katden",
-    "published_at": "2023-05-23T19:39:44.988Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Pricing & Value"
-    ],
-    "negative_themes": [],
-    "reason": "Super market - One store for all your groceries  needs good quality , reasonable price, it",
-    "quote": "Super market - One store for all your groceries  needs good quality , reasonable price, it's located back side lane to Raghavandra hospital,",
-    "analysis_model": "keyword-rules"
   },
   {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN4a2RiMVRREAE",
@@ -227556,46 +223729,6 @@
     "reason": null,
     "quote": null,
     "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURSaXNuR1lREAE",
-    "place_id": "ChIJy6Zk07b_wDsRmTxSUHsNdZw",
-    "store_name": "V mart",
-    "city": "Ujalaiwadi",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2023-04-22T10:45:03.642Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURSX05hQ2JREAE",
-    "place_id": "ChIJ2afUZCMlrDsRO5RYDsjLHuM",
-    "store_name": "V mart department",
-    "city": "Belarahalli",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "Any time help....",
-    "original_text": "Any time help....",
-    "published_at": "2023-04-20T15:49:20.991Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Any time help....",
-    "quote": "Any time help....",
-    "analysis_model": "keyword-rules"
   },
   {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURSbElLQi1RRRAB",
@@ -227775,33 +223908,6 @@
     "negative_themes": [],
     "reason": "Loved the store with needed stuff",
     "quote": "Loved the store with needed stuff",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNSMU1yYTFBRRAB",
-    "place_id": "ChIJy6Zk07b_wDsRmTxSUHsNdZw",
-    "store_name": "V mart",
-    "city": "Ujalaiwadi",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "Best quality and service 👌",
-    "original_text": "Best quality and service 👌",
-    "published_at": "2023-03-26T05:42:53.771Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour"
-    ],
-    "negative_themes": [],
-    "reason": "Best quality and service 👌",
-    "quote": "Best quality and service 👌",
     "analysis_model": "keyword-rules"
   },
   {
@@ -227994,26 +224100,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURCNV9xNEpREAE",
-    "place_id": "ChIJoWEcQ49dUjoRihqGo1C8Cd8",
-    "store_name": "V Mart Store",
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "stars": 3,
-    "text": "It is a small road side grocery shop. They also supply drinking water cans.",
-    "original_text": "It is a small road side grocery shop. They also supply drinking water cans.",
-    "published_at": "2023-01-30T18:19:58.304Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "neutral",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "It is a small road side grocery shop. They also supply drinking water cans.",
-    "quote": "It is a small road side grocery shop. They also supply drinking water cans.",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURCNl9uVWJREAE",
     "place_id": "ChIJCY6UmwFdUjoRRK4aHrJWCB4",
     "store_name": "V Mart Supermarket",
@@ -228159,33 +224245,6 @@
     "reason": null,
     "quote": null,
     "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNCejlDa3lRRRAB",
-    "place_id": "ChIJxZwcMH_b5zsRE9DwrAp6pd0",
-    "store_name": "V Mart",
-    "city": "Kaladhonda, Navi Mumbai",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "Best shop nice location general store particular thing of best quality and reasonable price good discounts and offers",
-    "original_text": "Best shop nice location general store particular thing of best quality and reasonable price good discounts and offers",
-    "published_at": "2023-01-07T12:56:44.618Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Pricing & Value"
-    ],
-    "negative_themes": [],
-    "reason": "Best shop nice location general store particular thing of best quality and reasonable pric",
-    "quote": "Best shop nice location general store particular thing of best quality and reasonable price good discounts and offers",
-    "analysis_model": "keyword-rules"
   },
   {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNCX2IyT3R3RRAB",
@@ -228404,26 +224463,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2022-12-20T06:52:08.585Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNCekp1Y0t3EAE",
-    "place_id": "ChIJy6Zk07b_wDsRmTxSUHsNdZw",
-    "store_name": "V mart",
-    "city": "Ujalaiwadi",
-    "state": "Maharashtra",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2022-12-19T06:16:45.589Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -228998,26 +225037,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNlNl9LaWVREAE",
-    "place_id": "ChIJGUvvI5RZqDsR75OlZU59U3k",
-    "store_name": "V-Mart",
-    "city": "Coimbatore",
-    "state": "Tamil Nadu",
-    "stars": 1,
-    "text": "",
-    "original_text": "",
-    "published_at": "2022-09-24T16:57:54.386Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNlczhfUFB3EAE",
     "place_id": "ChIJs8pK9MVzPDoRvjxajPcK1Ww",
     "store_name": "V mart",
@@ -229382,26 +225401,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNlNE9hUU13EAE",
-    "place_id": "ChIJkYuY7bMdYzkRVVZZvpCaICY",
-    "store_name": "v mart care",
-    "city": "Indore",
-    "state": "Madhya Pradesh",
-    "stars": 1,
-    "text": "There is no place such that",
-    "original_text": "There is no place such that",
-    "published_at": "2022-09-03T14:37:38.571Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "There is no place such that",
-    "quote": "There is no place such that",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR1NTdYUHJRRRAB",
     "place_id": "ChIJDZj5sqLJ5zsRJbnqheLYnQU",
     "store_name": "V Mart",
@@ -229491,26 +225490,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2022-08-25T17:34:07.353Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR1NVpDZVBnEAE",
-    "place_id": "ChIJoWEcQ49dUjoRihqGo1C8Cd8",
-    "store_name": "V Mart Store",
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2022-08-25T14:37:24.865Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -229749,66 +225728,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN1bVBTaFBREAE",
-    "place_id": "ChIJ27bQ7UARtzsRH5ZmlMR5l74",
-    "store_name": "V-Mart",
-    "city": "Ballari",
-    "state": "Karnataka",
-    "stars": 1,
-    "text": "",
-    "original_text": "",
-    "published_at": "2022-07-20T08:15:22.939Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURPbjktUHJRRRAB",
-    "place_id": "ChIJ_S66e-dxrDsRcsLQQX1eWtI",
-    "store_name": "V-MART",
-    "city": "Mekalanayakanahalli, Tenkaraikottai",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2022-07-17T19:05:03.065Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURPNzVPN3hBRRAB",
-    "place_id": "ChIJ27bQ7UARtzsRH5ZmlMR5l74",
-    "store_name": "V-Mart",
-    "city": "Ballari",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2022-07-17T15:15:14.636Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURPejhmVVBnEAE",
     "place_id": "ChIJT-Pr9pkBSzoRGUlEx8WutyA",
     "store_name": "V mart",
@@ -229901,46 +225820,6 @@
     "likes": 0,
     "has_text": false,
     "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURPa1BIY2J3EAE",
-    "place_id": "ChIJjR-nYwD_rTsRiIp34Wo9Xac",
-    "store_name": "V MART ,",
-    "city": "Kumbiganahalli",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2022-06-25T06:17:35.321Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNPc3Vhc0FnEAE",
-    "place_id": "ChIJkYuY7bMdYzkRVVZZvpCaICY",
-    "store_name": "v mart care",
-    "city": "Indore",
-    "state": "Madhya Pradesh",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2022-06-06T09:19:46.016Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
     "theme_sentiments": [],
     "themes": [],
     "negative_themes": [],
@@ -230490,26 +226369,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURtb0lqb2FREAE",
-    "place_id": "ChIJ_S66e-dxrDsRcsLQQX1eWtI",
-    "store_name": "V-MART",
-    "city": "Mekalanayakanahalli, Tenkaraikottai",
-    "state": "Tamil Nadu",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2022-01-15T15:05:21.411Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNtbDR5b0lREAE",
     "place_id": "ChIJA9CDVBoKHDoRlz6EwVqoT4c",
     "store_name": "V-Mart",
@@ -230670,26 +226529,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURLMS12X0h3EAE",
-    "place_id": "ChIJN8ZrLQq7eTkRvNocZ6H97ak",
-    "store_name": "V Mart",
-    "city": "Lalitpur",
-    "state": "Uttar Pradesh",
-    "stars": 1,
-    "text": "",
-    "original_text": "",
-    "published_at": "2021-05-19T15:49:38.228Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "negative",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNJdDgyU2ZnEAE",
     "place_id": "ChIJA9CDVBoKHDoRlz6EwVqoT4c",
     "store_name": "V-Mart",
@@ -230804,26 +226643,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURTaFkzakhnEAE",
-    "place_id": "ChIJB-nmojW79jkRWalvrKtsWws",
-    "store_name": "V-Mart",
-    "city": "Dhanbad, Kalakusuma",
-    "state": "Jharkhand",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2021-01-02T06:36:15.821Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNTNk9ySTlBRRAB",
     "place_id": "ChIJeZuWVn9_uTsRbzuWNn0EFeE",
     "store_name": "V-mart (Ranebennur)",
@@ -230881,38 +226700,6 @@
     "negative_themes": [],
     "reason": "Good Product",
     "quote": "Good Product",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURpMk5pSzVBRRAB",
-    "place_id": "ChIJB-nmojW79jkRWalvrKtsWws",
-    "store_name": "V-Mart",
-    "city": "Dhanbad, Kalakusuma",
-    "state": "Jharkhand",
-    "stars": 3,
-    "text": "very few staff on floor to assist customer.",
-    "original_text": "very few staff on floor to assist customer.",
-    "published_at": "2020-11-24T07:07:35.924Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "neutral",
-    "theme_sentiments": [
-      {
-        "theme": "Staff Behaviour",
-        "sentiment": "neutral"
-      },
-      {
-        "theme": "Cleanliness",
-        "sentiment": "neutral"
-      }
-    ],
-    "themes": [
-      "Staff Behaviour",
-      "Cleanliness"
-    ],
-    "negative_themes": [],
-    "reason": "very few staff on floor to assist customer.",
-    "quote": "very few staff on floor to assist customer.",
     "analysis_model": "keyword-rules"
   },
   {
@@ -231696,26 +227483,6 @@
     "analysis_model": "keyword-rules"
   },
   {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNNaHZ2VUp3EAE",
-    "place_id": "ChIJB-nmojW79jkRWalvrKtsWws",
-    "store_name": "V-Mart",
-    "city": "Dhanbad, Kalakusuma",
-    "state": "Jharkhand",
-    "stars": 4,
-    "text": "",
-    "original_text": "",
-    "published_at": "2019-11-20T02:41:45.398Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQwbmVLbTZBRRAB",
     "place_id": "ChIJFYDDVs8dDTkRDPuaWwibY1s",
     "store_name": "Vinay V Mart",
@@ -231725,26 +227492,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2019-11-16T12:26:17.270Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQwN2VUMWNREAE",
-    "place_id": "ChIJ_RNr2LHPyTsRa9F3VVer6eA",
-    "store_name": "V Mart Sales Inc.,",
-    "city": "Devasugur",
-    "state": "Karnataka",
-    "stars": 5,
-    "text": "",
-    "original_text": "",
-    "published_at": "2019-11-16T03:19:47.320Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
@@ -231956,33 +227703,6 @@
     "analysis_model": "star-rating"
   },
   {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNVcE5qVzhBRRAB",
-    "place_id": "ChIJ_RNr2LHPyTsRa9F3VVer6eA",
-    "store_name": "V Mart Sales Inc.,",
-    "city": "Devasugur",
-    "state": "Karnataka",
-    "stars": 4,
-    "text": "Nice clothings at low rates",
-    "original_text": "Nice clothings at low rates",
-    "published_at": "2019-07-18T03:02:10.487Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [
-      {
-        "theme": "Pricing & Value",
-        "sentiment": "positive"
-      }
-    ],
-    "themes": [
-      "Pricing & Value"
-    ],
-    "negative_themes": [],
-    "reason": "Nice clothings at low rates",
-    "quote": "Nice clothings at low rates",
-    "analysis_model": "keyword-rules"
-  },
-  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUM0NE96LVhnEAE",
     "place_id": "ChIJT7mLpBnfNzoRENfWmJg-Xps",
     "store_name": "V Mart",
@@ -232007,26 +227727,6 @@
     "negative_themes": [],
     "reason": "Ok but not as cheap as victory bazar but after victory bazar must visit after vcitory this",
     "quote": "Ok but not as cheap as victory bazar but after victory bazar must visit after vcitory this vmart is second place",
-    "analysis_model": "keyword-rules"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNvek16TTB3RRAB",
-    "place_id": "ChIJOdVmewVPXDkR9XvT7yebrtU",
-    "store_name": "V MART Showroom",
-    "city": "Visnagar",
-    "state": "Gujarat",
-    "stars": 5,
-    "text": "Good",
-    "original_text": "Good",
-    "published_at": "2019-02-06T18:49:06.778Z",
-    "likes": 0,
-    "has_text": true,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": "Good",
-    "quote": "Good",
     "analysis_model": "keyword-rules"
   },
   {
@@ -232079,26 +227779,6 @@
     "text": "",
     "original_text": "",
     "published_at": "2018-11-13T18:01:09.245Z",
-    "likes": 0,
-    "has_text": false,
-    "sentiment": "positive",
-    "theme_sentiments": [],
-    "themes": [],
-    "negative_themes": [],
-    "reason": null,
-    "quote": null,
-    "analysis_model": "star-rating"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR3b0puR2JBEAE",
-    "place_id": "ChIJOdVmewVPXDkR9XvT7yebrtU",
-    "store_name": "V MART Showroom",
-    "city": "Visnagar",
-    "state": "Gujarat",
-    "stars": 4,
-    "text": "",
-    "original_text": "",
-    "published_at": "2018-10-19T10:28:47.258Z",
     "likes": 0,
     "has_text": false,
     "sentiment": "positive",
